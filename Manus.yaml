@@ -1,0 +1,7 @@
+# Manus Split Routing (Clash / mihomo rule-provider, behavior: classical)
+payload:
+  - DOMAIN-SUFFIX,manus.im
+  - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,cue.im
+  - DOMAIN-SUFFIX,manus.space
+  - DOMAIN-SUFFIX,manuscdn.com

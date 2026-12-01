@@ -1,0 +1,9 @@
+# PlayStation rule set (mihomo classical), generated weekly from
+# blackmatrix7/ios_rule_script rule/Loon/PlayStation — the upstream data
+# kelee's ShuntRules builds on; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN-SUFFIX,playstation.com'
+  - 'DOMAIN-SUFFIX,playstation.net'
+  - 'DOMAIN-SUFFIX,playstationnetwork.com'
+  - 'DOMAIN-SUFFIX,sonyentertainmentnetwork.com'

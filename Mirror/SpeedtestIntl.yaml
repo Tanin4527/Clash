@@ -1,0 +1,13 @@
+# SpeedtestIntl rule set (mihomo classical), generated weekly from
+# blackmatrix7/ios_rule_script rule/Loon/Speedtest — the upstream data
+# kelee's ShuntRules builds on; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN-SUFFIX,fast.com'
+  - 'DOMAIN-SUFFIX,ooklaserver.net'
+  - 'DOMAIN-SUFFIX,speed.cloudflare.com'
+  - 'DOMAIN-SUFFIX,speed.dler.io'
+  - 'DOMAIN-SUFFIX,speedtest.co'
+  - 'DOMAIN-SUFFIX,speedtest.net'
+  - 'DOMAIN-SUFFIX,speedtestcustom.com'
+  - 'DOMAIN-KEYWORD,speedtest'

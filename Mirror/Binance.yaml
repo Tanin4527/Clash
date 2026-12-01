@@ -1,0 +1,17 @@
+# Binance rule set (mihomo classical), generated weekly from
+# blackmatrix7/ios_rule_script rule/Loon/Binance — the upstream data
+# kelee's ShuntRules builds on; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN-SUFFIX,appsflayer.com'
+  - 'DOMAIN-SUFFIX,binance.cloud'
+  - 'DOMAIN-SUFFIX,binance.com'
+  - 'DOMAIN-SUFFIX,binance.me'
+  - 'DOMAIN-SUFFIX,binancecnt.com'
+  - 'DOMAIN-SUFFIX,binancefuture.com'
+  - 'DOMAIN-SUFFIX,bnappzh.co'
+  - 'DOMAIN-SUFFIX,bnbstatic.com'
+  - 'DOMAIN-SUFFIX,bnbzh.ac'
+  - 'DOMAIN-SUFFIX,bntrace.com'
+  - 'DOMAIN-SUFFIX,saasexch.cc'
+  - 'DOMAIN-SUFFIX,saasexch.com'

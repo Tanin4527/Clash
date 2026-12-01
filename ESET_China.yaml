@@ -1,0 +1,12 @@
+# ESET_China (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/ESET_China.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,e5.sk
+  - DOMAIN-SUFFIX,eset.com
+  - DOMAIN-SUFFIX,eset.eu
+  - DOMAIN-SUFFIX,eset.sk
+  - DOMAIN-SUFFIX,eset.systems
+  - DOMAIN-SUFFIX,esetsoftware.com
+  - DOMAIN,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
+  - DOMAIN,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com

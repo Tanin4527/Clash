@@ -1,0 +1,12 @@
+# AppleTV rule set (mihomo classical), generated weekly from
+# blackmatrix7/ios_rule_script rule/Loon/AppleTV — the upstream data
+# kelee's ShuntRules builds on; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN,hls-amt.itunes.apple.com'
+  - 'DOMAIN,hls.itunes.apple.com'
+  - 'DOMAIN,np-edge.itunes.apple.com'
+  - 'DOMAIN,play-edge.itunes.apple.com'
+  - 'DOMAIN,tv.applemusic.com'
+  - 'DOMAIN,uts-api.itunes.apple.com'
+  - 'DOMAIN-SUFFIX,tv.apple.com'

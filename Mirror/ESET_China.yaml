@@ -1,0 +1,13 @@
+# ESET_China rule set (mihomo classical), generated weekly from
+# MetaCubeX/meta-rules-dat geosite 'eset'; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com'
+  - 'DOMAIN,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com'
+  - 'DOMAIN-SUFFIX,e5.sk'
+  - 'DOMAIN-SUFFIX,eset.com'
+  - 'DOMAIN-SUFFIX,eset.eu'
+  - 'DOMAIN-SUFFIX,eset.sk'
+  - 'DOMAIN-SUFFIX,eset.systems'
+  - 'DOMAIN-SUFFIX,esetsoftware.com'
+  - 'DOMAIN-SUFFIX,cn.eset.com'

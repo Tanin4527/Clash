@@ -1,0 +1,20 @@
+# Epic rule set (mihomo classical), generated weekly from
+# blackmatrix7/ios_rule_script rule/Loon/Epic — the upstream data
+# kelee's ShuntRules builds on; converted by scripts/update_rules.py.
+# Version: 2026-12-02 (auto)
+payload:
+  - 'DOMAIN-SUFFIX,battlebreakers.com'
+  - 'DOMAIN-SUFFIX,eac-cdn.com'
+  - 'DOMAIN-SUFFIX,easy.ac'
+  - 'DOMAIN-SUFFIX,easyanticheat.net'
+  - 'DOMAIN-SUFFIX,epicgames.com'
+  - 'DOMAIN-SUFFIX,epicgames.dev'
+  - 'DOMAIN-SUFFIX,fortnite.com'
+  - 'DOMAIN-SUFFIX,helpshift.com'
+  - 'DOMAIN-SUFFIX,paragon.com'
+  - 'DOMAIN-SUFFIX,playparagon.com'
+  - 'DOMAIN-SUFFIX,roborecall.com'
+  - 'DOMAIN-SUFFIX,shadowcomplex.com'
+  - 'DOMAIN-SUFFIX,spyjinx.com'
+  - 'DOMAIN-SUFFIX,unrealengine.com'
+  - 'DOMAIN-SUFFIX,unrealtournament.com'
