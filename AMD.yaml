@@ -1,0 +1,9 @@
+# AMD (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/AMD.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,amd.com
+  - DOMAIN-SUFFIX,amd.com.cn
+  - DOMAIN-SUFFIX,amdfanstore.com
+  - DOMAIN-SUFFIX,amdgaming.com
+  - DOMAIN-SUFFIX,radeon.com

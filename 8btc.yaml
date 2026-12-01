@@ -1,0 +1,9 @@
+# 8btc (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/8btc.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,8btc.com
+  - DOMAIN-SUFFIX,bystack.com
+  - DOMAIN-SUFFIX,chainnode.com
+  - DOMAIN-SUFFIX,matpool.com
+  - DOMAIN-SUFFIX,matpool.net

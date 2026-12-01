@@ -1,0 +1,14 @@
+# 56 (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/56.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,56.com
+  - DOMAIN-SUFFIX,56img.com
+  - DOMAIN-SUFFIX,56imgs.com
+  - DOMAIN-SUFFIX,icaneasy.com
+  - DOMAIN-SUFFIX,icanvideo.com
+  - DOMAIN-SUFFIX,qf.com.cn
+  - DOMAIN-SUFFIX,qianfan.tv
+  - DOMAIN-SUFFIX,somama.com
+  - DOMAIN-SUFFIX,v-56.com
+  - DOMAIN-SUFFIX,vicovico.com

@@ -1,0 +1,11 @@
+# Fengxing (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Fengxing.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fspcdn.com
+  - DOMAIN-SUFFIX,fun.tv
+  - DOMAIN-SUFFIX,funshion.com
+  - DOMAIN-SUFFIX,funshion.net
+  - DOMAIN-SUFFIX,ibidian.com
+  - DOMAIN-SUFFIX,jvcsmart.cn
+  - DOMAIN-SUFFIX,jvcsmart.com.cn

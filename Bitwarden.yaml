@@ -1,0 +1,9 @@
+# Bitwarden (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Bitwarden.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,bitwarden.com
+  - DOMAIN-SUFFIX,bitwarden.eu
+  - DOMAIN-SUFFIX,bitwarden.net
+  - DOMAIN-SUFFIX,btwrdn.co
+  - DOMAIN-SUFFIX,btwrdn.com

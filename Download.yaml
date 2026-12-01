@@ -1,0 +1,10 @@
+# Download (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/Download.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,qbittorrent.org
+  - DOMAIN-KEYWORD,aria2
+  - DOMAIN-KEYWORD,thunder
+  - DOMAIN-KEYWORD,xlliveud
+  - DOMAIN-KEYWORD,xunlei
+  - DOMAIN-KEYWORD,yunpan

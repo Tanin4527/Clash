@@ -1,0 +1,16 @@
+# Anker (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Anker.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,anker-in.com
+  - DOMAIN-SUFFIX,anker.com
+  - DOMAIN-SUFFIX,anker.com.cn
+  - DOMAIN-SUFFIX,ankersolix.com
+  - DOMAIN-SUFFIX,ankerwork.cn
+  - DOMAIN-SUFFIX,eufy.com
+  - DOMAIN-SUFFIX,eufycn.com
+  - DOMAIN-SUFFIX,eufylife.com
+  - DOMAIN-SUFFIX,eufymake.com
+  - DOMAIN-SUFFIX,eufymake.com.cn
+  - DOMAIN-SUFFIX,soundcore.com
+  - DOMAIN-SUFFIX,soundcore.com.cn

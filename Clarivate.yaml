@@ -1,0 +1,9 @@
+# Clarivate (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Clarivate.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,clarivate.com
+  - DOMAIN-SUFFIX,isiknowledge.com
+  - DOMAIN-SUFFIX,newisiknowledge.com
+  - DOMAIN-SUFFIX,webofknowledge.com
+  - DOMAIN-SUFFIX,webofscience.com

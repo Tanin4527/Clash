@@ -1,0 +1,9 @@
+# Chatwhores (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Chatwhores.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chatwhores.com
+  - DOMAIN-SUFFIX,chatwhores.net
+  - DOMAIN-SUFFIX,chatwhores.org
+  - DOMAIN-SUFFIX,chatwhores.sex
+  - DOMAIN-SUFFIX,chatwhores.tv

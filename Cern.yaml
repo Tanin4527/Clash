@@ -1,0 +1,11 @@
+# Cern (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Cern.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,ams02.space
+  - DOMAIN-SUFFIX,cern
+  - DOMAIN-SUFFIX,cern.ch
+  - DOMAIN-SUFFIX,cixp.net
+  - DOMAIN-SUFFIX,dotcernpilot.info
+  - DOMAIN-SUFFIX,ippog.org
+  - DOMAIN-SUFFIX,linearcollider.org

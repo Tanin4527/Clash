@@ -1,0 +1,9 @@
+# ChuangKeTie (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/ChuangKeTie.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,byfan.cn
+  - DOMAIN-SUFFIX,chuangkit.com
+  - DOMAIN-SUFFIX,ckt.cn
+  - DOMAIN-SUFFIX,huoziyin.cn
+  - DOMAIN-SUFFIX,huoziyin.com

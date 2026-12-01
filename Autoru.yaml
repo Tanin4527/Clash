@@ -1,0 +1,9 @@
+# Autoru (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Autoru.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,apiauto.ru
+  - DOMAIN-SUFFIX,auto.ru
+  - DOMAIN-SUFFIX,autoru.me
+  - DOMAIN-SUFFIX,avto.ru
+  - DOMAIN-SUFFIX,cm.expert

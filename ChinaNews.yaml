@@ -1,0 +1,13 @@
+# ChinaNews (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/ChinaNews.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chinanews.com
+  - DOMAIN-SUFFIX,chinanews.com.cn
+  - DOMAIN-SUFFIX,chinaqw.com
+  - DOMAIN-SUFFIX,cns.com.cn
+  - DOMAIN-SUFFIX,cnsimg.net
+  - DOMAIN-SUFFIX,ecns.cn
+  - DOMAIN-SUFFIX,inewsweek.cn
+  - DOMAIN-SUFFIX,jwview.com
+  - DOMAIN-SUFFIX,xinmeng.info

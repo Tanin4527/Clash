@@ -1,0 +1,11 @@
+# Cdprojekt (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Cdprojekt.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cdpred.services
+  - DOMAIN-SUFFIX,cdprojekt.com
+  - DOMAIN-SUFFIX,cdprojekt.red
+  - DOMAIN-SUFFIX,cdprojektred.com
+  - DOMAIN-SUFFIX,cyberpunk.net
+  - DOMAIN-SUFFIX,playgwent.com
+  - DOMAIN-SUFFIX,thewitcher.com

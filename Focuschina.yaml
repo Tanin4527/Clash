@@ -1,0 +1,9 @@
+# Focuschina (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Focuschina.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,focuschina.com
+  - DOMAIN-SUFFIX,made-in-china.com
+  - DOMAIN-SUFFIX,micstatic.com
+  - DOMAIN-SUFFIX,trademessenger.com
+  - DOMAIN-SUFFIX,vemic.com

@@ -1,0 +1,9 @@
+# Ctexcel (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Ctexcel.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,ctexcel.ca
+  - DOMAIN-SUFFIX,ctexcel.com
+  - DOMAIN-SUFFIX,ctexcel.com.hk
+  - DOMAIN-SUFFIX,ctexcel.fr
+  - DOMAIN-SUFFIX,ctexcel.us

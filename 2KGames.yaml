@@ -1,0 +1,11 @@
+# 2KGames (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/2KGames.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,2k.com
+  - DOMAIN-SUFFIX,2kcoretech.online
+  - DOMAIN-SUFFIX,2kct.onl
+  - DOMAIN-SUFFIX,2kgames.com
+  - DOMAIN-SUFFIX,2ksports.com
+  - DOMAIN-SUFFIX,2kweb.online
+  - DOMAIN-SUFFIX,take2games.com

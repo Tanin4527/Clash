@@ -1,0 +1,9 @@
+# Amc (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Amc.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,amc.com
+  - DOMAIN-SUFFIX,amcn.com
+  - DOMAIN-SUFFIX,amcnetworks.com
+  - DOMAIN-SUFFIX,amcplus.com
+  - DOMAIN-SUFFIX,e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com

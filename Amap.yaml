@@ -1,0 +1,15 @@
+# Amap (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Amap.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,a-map.cn
+  - DOMAIN-SUFFIX,a-map.co
+  - DOMAIN-SUFFIX,a-map.link
+  - DOMAIN-SUFFIX,a-map.vip
+  - DOMAIN-SUFFIX,acloudrender.com
+  - DOMAIN-SUFFIX,amap.com
+  - DOMAIN-SUFFIX,amap.net
+  - DOMAIN-SUFFIX,amapauto.com
+  - DOMAIN-SUFFIX,anav.com
+  - DOMAIN-SUFFIX,autonavi.com
+  - DOMAIN-SUFFIX,gaode.com

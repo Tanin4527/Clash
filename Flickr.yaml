@@ -1,0 +1,9 @@
+# Flickr (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Flickr.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,flic.kr
+  - DOMAIN-SUFFIX,flickr
+  - DOMAIN-SUFFIX,flickr.com
+  - DOMAIN-SUFFIX,flickr.net
+  - DOMAIN-SUFFIX,staticflickr.com

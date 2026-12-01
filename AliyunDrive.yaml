@@ -1,0 +1,10 @@
+# AliyunDrive (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/AliyunDrive.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,alicloudccp.com
+  - DOMAIN-SUFFIX,alipan.com
+  - DOMAIN-SUFFIX,aliyundrive.cloud
+  - DOMAIN-SUFFIX,aliyundrive.com
+  - DOMAIN-SUFFIX,aliyundrive.net
+  - DOMAIN-SUFFIX,yunpan.aliyun.com

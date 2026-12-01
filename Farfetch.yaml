@@ -1,0 +1,12 @@
+# Farfetch (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Farfetch.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,farfetch-apps.com
+  - DOMAIN-SUFFIX,farfetch-contents.com
+  - DOMAIN-SUFFIX,farfetch.cn
+  - DOMAIN-SUFFIX,farfetch.com
+  - DOMAIN-SUFFIX,farfetch.com.cn
+  - DOMAIN-SUFFIX,farfetch.net
+  - DOMAIN-SUFFIX,farfetch.net.cn
+  - DOMAIN-SUFFIX,fflnk.net

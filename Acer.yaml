@@ -1,0 +1,9 @@
+# Acer (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Acer.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,acer-group.com
+  - DOMAIN-SUFFIX,acer.com
+  - DOMAIN-SUFFIX,acer.com.cn
+  - DOMAIN-SUFFIX,founderpc.cn
+  - DOMAIN-SUFFIX,founderpc.com

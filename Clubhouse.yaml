@@ -1,0 +1,9 @@
+# Clubhouse (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Clubhouse.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,clubhouse.com
+  - DOMAIN-SUFFIX,clubhouseapi.com
+  - DOMAIN-SUFFIX,joinclubhouse.com
+  - DOMAIN,clubhouse.pubnub.com
+  - DOMAIN,clubhouseprod.s3.amazonaws.com

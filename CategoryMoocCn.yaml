@@ -1,0 +1,15 @@
+# CategoryMoocCn (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/CategoryMoocCn.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chinesemooc.org
+  - DOMAIN-SUFFIX,cnmooc.org
+  - DOMAIN-SUFFIX,icourse163.org
+  - DOMAIN-SUFFIX,icourses.cn
+  - DOMAIN-SUFFIX,icve.com.cn
+  - DOMAIN-SUFFIX,mooc.cn
+  - DOMAIN-SUFFIX,openlearning.com
+  - DOMAIN-SUFFIX,pmphmooc.com
+  - DOMAIN,moocs.unipus.cn
+  - DOMAIN,opencourse.pku.edu.cn
+  - DOMAIN,study.163.com

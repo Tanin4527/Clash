@@ -1,0 +1,10 @@
+# Fedora (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Fedora.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fedoraforum.org
+  - DOMAIN-SUFFIX,fedorainfracloud.org
+  - DOMAIN-SUFFIX,fedoramagazine.org
+  - DOMAIN-SUFFIX,fedorapeople.org
+  - DOMAIN-SUFFIX,fedoraproject.org
+  - DOMAIN-SUFFIX,getfedora.org

@@ -1,0 +1,9 @@
+# Dailymotion (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Dailymotion.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,dai.ly
+  - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,dm-event.net
+  - DOMAIN-SUFFIX,dmcdn.net
+  - DOMAIN-SUFFIX,dmxleo.com

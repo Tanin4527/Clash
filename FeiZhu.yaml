@@ -1,0 +1,24 @@
+# FeiZhu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/FeiZhu.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,alitrip.com
+  - DOMAIN-SUFFIX,asczwa.com
+  - DOMAIN-SUFFIX,asczxcefsv.com
+  - DOMAIN-SUFFIX,bcvbw.com
+  - DOMAIN-SUFFIX,dfkhgj.com
+  - DOMAIN-SUFFIX,edcdfg.com
+  - DOMAIN-SUFFIX,ereuiib.com
+  - DOMAIN-SUFFIX,fdfgdf.cn
+  - DOMAIN-SUFFIX,feizhu.cn
+  - DOMAIN-SUFFIX,feizhu.com
+  - DOMAIN-SUFFIX,fliggy.com
+  - DOMAIN-SUFFIX,fliggy.hk
+  - DOMAIN-SUFFIX,iuynfg.com
+  - DOMAIN-SUFFIX,jhgtgb.com
+  - DOMAIN-SUFFIX,mnbvbqw.com
+  - DOMAIN-SUFFIX,ujmjk.com
+  - DOMAIN-SUFFIX,vfvdf.com
+  - DOMAIN-SUFFIX,xcvvs.com
+  - DOMAIN-SUFFIX,zxczw.com
+  - DOMAIN-SUFFIX,zzxca.com

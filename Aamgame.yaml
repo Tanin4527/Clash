@@ -1,0 +1,9 @@
+# Aamgame (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Aamgame.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,aamgame.com
+  - DOMAIN-SUFFIX,aamgame.mobi
+  - DOMAIN-SUFFIX,aamgame.net
+  - DOMAIN-SUFFIX,aamsmart.com
+  - DOMAIN-SUFFIX,singworld.net

@@ -1,0 +1,9 @@
+# CategoryUrlshortner (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/CategoryUrlshortner.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,bit.ly
+  - DOMAIN-SUFFIX,bitly.com
+  - DOMAIN-SUFFIX,bitly.is
+  - DOMAIN-SUFFIX,shorturl.at
+  - DOMAIN-SUFFIX,tinyurl.com

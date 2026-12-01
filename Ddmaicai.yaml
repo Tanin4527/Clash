@@ -1,0 +1,13 @@
+# Ddmaicai (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Ddmaicai.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,100.me
+  - DOMAIN-SUFFIX,ddcorp.net
+  - DOMAIN-SUFFIX,ddfresh.net
+  - DOMAIN-SUFFIX,ddimg.mobi
+  - DOMAIN-SUFFIX,ddmaicai.net
+  - DOMAIN-SUFFIX,ddmc.mobi
+  - DOMAIN-SUFFIX,dduser.mobi
+  - DOMAIN-SUFFIX,ddxq.mobi
+  - DOMAIN-SUFFIX,imaicai.mobi

@@ -1,0 +1,9 @@
+# Aligames (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Aligames.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,9game.cn
+  - DOMAIN-SUFFIX,aligames.com
+  - DOMAIN-SUFFIX,jiaoyimao.cn
+  - DOMAIN-SUFFIX,jiaoyimao.com
+  - DOMAIN-SUFFIX,lingxigames.com

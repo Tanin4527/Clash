@@ -1,0 +1,11 @@
+# Avaxhome (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Avaxhome.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,avh.world
+  - DOMAIN-SUFFIX,avxde.org
+  - DOMAIN-SUFFIX,avxhm.is
+  - DOMAIN-SUFFIX,avxhm.se
+  - DOMAIN-SUFFIX,avxlive.icu
+  - DOMAIN-SUFFIX,xsava.xyz
+  - DOMAIN-SUFFIX,zavat.pw

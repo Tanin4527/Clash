@@ -1,0 +1,13 @@
+# Fastly (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Fastly.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fastly-edge.com
+  - DOMAIN-SUFFIX,fastly-insights.com
+  - DOMAIN-SUFFIX,fastly-terrarium.com
+  - DOMAIN-SUFFIX,fastly.com
+  - DOMAIN-SUFFIX,fastly.io
+  - DOMAIN-SUFFIX,fastly.net
+  - DOMAIN-SUFFIX,fastlydns.net
+  - DOMAIN-SUFFIX,fastlylabs.com
+  - DOMAIN-SUFFIX,fastlylb.net

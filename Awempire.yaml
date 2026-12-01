@@ -1,0 +1,9 @@
+# Awempire (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Awempire.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,awempire.com
+  - DOMAIN-SUFFIX,dditsadn.com
+  - DOMAIN-SUFFIX,dditscdn.com
+  - DOMAIN-SUFFIX,docleradn.com
+  - DOMAIN-SUFFIX,doclercdn.com

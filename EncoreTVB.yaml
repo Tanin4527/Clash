@@ -1,0 +1,9 @@
+# EncoreTVB (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/EncoreTVB.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,encoretvb.com
+  - DOMAIN,bcbolt446c5271-a.akamaihd.net
+  - DOMAIN,content.jwplatform.com
+  - DOMAIN,edge.api.brightcove.com
+  - DOMAIN,videos-f.jwpsrv.com

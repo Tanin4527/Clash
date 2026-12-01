@@ -1,0 +1,9 @@
+# Borneoschematics (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Borneoschematics.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,borneo.world
+  - DOMAIN-SUFFIX,borneoasia.com
+  - DOMAIN-SUFFIX,borneoschematic.com
+  - DOMAIN-SUFFIX,bosharso.net
+  - DOMAIN-SUFFIX,hostborneo.org

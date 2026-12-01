@@ -1,0 +1,12 @@
+# BritboxUK (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/BritboxUK.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,bb-static.com
+  - DOMAIN-SUFFIX,bbc.co.uk
+  - DOMAIN-SUFFIX,britbox.co.uk
+  - DOMAIN-SUFFIX,britbox.com
+  - DOMAIN-SUFFIX,itv.com
+  - DOMAIN-SUFFIX,massive-itv.com
+  - DOMAIN,itvpnp.live.ott.irdeto.com
+  - DOMAIN,itvpnp.stage.ott.irdeto.com

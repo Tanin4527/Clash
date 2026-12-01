@@ -1,0 +1,9 @@
+# Android (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Android.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,android
+  - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,androidify.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,android.googlesource.com

@@ -1,0 +1,10 @@
+# Ficbook (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Ficbook.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fanfictionero.com
+  - DOMAIN-SUFFIX,fic.fan
+  - DOMAIN-SUFFIX,ficador.com
+  - DOMAIN-SUFFIX,ficbook.net
+  - DOMAIN-SUFFIX,ficmania.com
+  - DOMAIN-SUFFIX,teinon.net

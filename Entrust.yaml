@@ -1,0 +1,13 @@
+# Entrust (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Entrust.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,affirmtrust.com
+  - DOMAIN-SUFFIX,atos.net
+  - DOMAIN-SUFFIX,certificat2.com
+  - DOMAIN-SUFFIX,entrust.cn
+  - DOMAIN-SUFFIX,entrust.com
+  - DOMAIN-SUFFIX,entrust.net
+  - DOMAIN-SUFFIX,entrustdatacard.com
+  - DOMAIN-SUFFIX,myatos.net
+  - DOMAIN-SUFFIX,trendmicro.com

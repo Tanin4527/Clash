@@ -1,0 +1,10 @@
+# Braveux (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Braveux.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,braventures.com
+  - DOMAIN-SUFFIX,braveux.com
+  - DOMAIN-SUFFIX,compass.is
+  - DOMAIN-SUFFIX,fightforux.com
+  - DOMAIN-SUFFIX,forthebadge.com
+  - DOMAIN-SUFFIX,stockagainstphotography.com

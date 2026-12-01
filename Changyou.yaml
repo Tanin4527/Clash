@@ -1,0 +1,13 @@
+# Changyou (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Changyou.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,17173.com
+  - DOMAIN-SUFFIX,17173cdn.com
+  - DOMAIN-SUFFIX,1y.com
+  - DOMAIN-SUFFIX,1ycdn.com
+  - DOMAIN-SUFFIX,changyou.com
+  - DOMAIN-SUFFIX,cy.com
+  - DOMAIN-SUFFIX,playcool.com
+  - DOMAIN-SUFFIX,yeyou.com
+  - DOMAIN-SUFFIX,yeyoucdn.com

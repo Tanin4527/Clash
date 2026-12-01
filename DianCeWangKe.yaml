@@ -1,0 +1,12 @@
+# DianCeWangKe (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/DianCeWangKe.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,pgyer.cc
+  - DOMAIN-SUFFIX,pgyer.com
+  - DOMAIN-SUFFIX,pgyer.im
+  - DOMAIN-SUFFIX,qcers.com
+  - DOMAIN-SUFFIX,qcers.net
+  - DOMAIN-SUFFIX,testin.im
+  - DOMAIN-SUFFIX,tracup.com
+  - DOMAIN-SUFFIX,xcxwo.com

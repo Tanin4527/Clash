@@ -1,0 +1,9 @@
+# CableTV (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/CableTV.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cabletv.com.hk
+  - DOMAIN-SUFFIX,fantv.hk
+  - DOMAIN-SUFFIX,hkopentv.com
+  - DOMAIN-SUFFIX,hoy.tv
+  - DOMAIN-SUFFIX,i-cable.com

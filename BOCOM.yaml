@@ -1,0 +1,10 @@
+# BOCOM (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/BOCOM.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,95559.com.cn
+  - DOMAIN-SUFFIX,95559.sh.cn
+  - DOMAIN-SUFFIX,bankcomm.com
+  - DOMAIN-SUFFIX,bankcomm.com.au
+  - DOMAIN-SUFFIX,bankcomm.com.mo
+  - DOMAIN-SUFFIX,bankcomm.com.tw

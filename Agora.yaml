@@ -1,0 +1,9 @@
+# Agora (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Agora.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,agora.io
+  - DOMAIN-SUFFIX,agoraio.cn
+  - DOMAIN-SUFFIX,agoralab.co
+  - DOMAIN-SUFFIX,easemob.com
+  - DOMAIN-SUFFIX,shengwang.cn

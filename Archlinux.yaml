@@ -1,0 +1,10 @@
+# Archlinux (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Archlinux.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,archlinux.de
+  - DOMAIN-SUFFIX,archlinux.org
+  - DOMAIN-SUFFIX,archlinux.page
+  - DOMAIN-SUFFIX,archlinuxarm.org
+  - DOMAIN-SUFFIX,archlinuxcn.org
+  - DOMAIN-SUFFIX,pkgbuild.com

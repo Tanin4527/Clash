@@ -1,0 +1,9 @@
+# Framer (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Framer.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,framer.com
+  - DOMAIN-SUFFIX,framer.website
+  - DOMAIN-SUFFIX,framercanvas.com
+  - DOMAIN-SUFFIX,framerstatic.com
+  - DOMAIN-SUFFIX,framerusercontent.com

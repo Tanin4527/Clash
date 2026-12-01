@@ -1,0 +1,9 @@
+# Dingdatech (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Dingdatech.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,diiing.cn
+  - DOMAIN-SUFFIX,dingdachuxing.com
+  - DOMAIN-SUFFIX,dingdatech.com
+  - DOMAIN-SUFFIX,jintdev.com
+  - DOMAIN-SUFFIX,xiangbababus.com

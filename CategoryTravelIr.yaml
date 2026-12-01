@@ -1,0 +1,11 @@
+# CategoryTravelIr (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/CategoryTravelIr.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,alibaba.ir
+  - DOMAIN-SUFFIX,flightio.com
+  - DOMAIN-SUFFIX,mrbilit.com
+  - DOMAIN-SUFFIX,tap30.services
+  - DOMAIN-SUFFIX,tap33.me
+  - DOMAIN-SUFFIX,tapsi.cab
+  - DOMAIN-SUFFIX,tapsi.ir
