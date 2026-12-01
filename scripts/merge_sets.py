@@ -270,6 +270,15 @@ def count_existing(path):
     return n
 
 
+# Hand-added entries that must survive weekly re-merges (user-directed,
+# not from any upstream). spaceship.com: Spaceship's checkout blocks
+# proxy出口 IPs from using promo codes, so it always goes DIRECT
+# (老沫 2026-12-02 定).
+LOCAL_EXTRA = {
+    "Direct": {("DOMAIN-SUFFIX", "spaceship.com")},
+}
+
+
 def build_set(name, spec, today):
     per_source = {}
     merged = set()
@@ -295,6 +304,7 @@ def build_set(name, spec, today):
         return None, "no source readable", {}
     pre = sum(len(v) for v in per_source.values())
     merged = prune(merged)
+    merged |= LOCAL_EXTRA.get(name, set())
     post = len(merged)
     stats = {"sources": sorted(per_source), "pre": pre, "post": post,
              "per_source": {f: len(v) for f, v in per_source.items()}}

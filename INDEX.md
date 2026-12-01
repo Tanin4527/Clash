@@ -36,7 +36,7 @@
 | TikTok | blackmatrix7 + MetaCubeX + v2fly | 60 | https://tanin-rules.tanin4527.workers.dev/Clash/TikTok.yaml |
 | SpeedtestIntl | blackmatrix7 + MetaCubeX + v2fly | 24 | https://tanin-rules.tanin4527.workers.dev/Clash/SpeedtestIntl.yaml |
 | Game | blackmatrix7 + MetaCubeX | 1167 | https://tanin-rules.tanin4527.workers.dev/Clash/Game.yaml |
-| Direct | blackmatrix7 + MetaCubeX | 5662 | https://tanin-rules.tanin4527.workers.dev/Clash/Direct.yaml |
+| Direct | blackmatrix7 + MetaCubeX | 5663 | https://tanin-rules.tanin4527.workers.dev/Clash/Direct.yaml |
 | Proxy | blackmatrix7 + MetaCubeX | 26699 | https://tanin-rules.tanin4527.workers.dev/Clash/Proxy.yaml |
 | LAN | blackmatrix7 + MetaCubeX | 152 | https://tanin-rules.tanin4527.workers.dev/Clash/LAN.yaml |
 | ESET_China | MetaCubeX + v2fly | 8 | https://tanin-rules.tanin4527.workers.dev/Clash/ESET_China.yaml |
