@@ -1,0 +1,13 @@
+# Yostar (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Yostar.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,stargazer-games.com
+  - DOMAIN-SUFFIX,stellasora.global
+  - DOMAIN-SUFFIX,stellasora.jp
+  - DOMAIN-SUFFIX,yo-star.com
+  - DOMAIN-SUFFIX,yostar-pictures.co.jp
+  - DOMAIN-SUFFIX,yostar.cn
+  - DOMAIN-SUFFIX,yostar.co.jp
+  - DOMAIN-SUFFIX,yostar.net
+  - DOMAIN-SUFFIX,yostarplat.com

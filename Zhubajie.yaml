@@ -1,0 +1,9 @@
+# Zhubajie (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Zhubajie.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,tianpeng.com
+  - DOMAIN-SUFFIX,zbj.com
+  - DOMAIN-SUFFIX,zbjdev.com
+  - DOMAIN-SUFFIX,zbjimg.com
+  - DOMAIN-SUFFIX,zhubajie.com

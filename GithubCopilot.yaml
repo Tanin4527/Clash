@@ -1,0 +1,11 @@
+# GithubCopilot (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/GithubCopilot.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-telemetry-service.githubusercontent.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
+  - DOMAIN,copilot-workspace.githubnext.com
+  - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com

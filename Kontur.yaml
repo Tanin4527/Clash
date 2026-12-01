@@ -1,0 +1,9 @@
+# Kontur (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Kontur.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,kontur-inc.com
+  - DOMAIN-SUFFIX,kontur.host
+  - DOMAIN-SUFFIX,kontur.ru
+  - DOMAIN-SUFFIX,ktalk.host
+  - DOMAIN-SUFFIX,ktalk.ru

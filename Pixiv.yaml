@@ -1,0 +1,16 @@
+# Pixiv (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Pixiv.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,ads-pixiv.net
+  - DOMAIN-SUFFIX,booth.pm
+  - DOMAIN-SUFFIX,fanbox.cc
+  - DOMAIN-SUFFIX,pixiv-recommend.net
+  - DOMAIN-SUFFIX,pixiv.cat
+  - DOMAIN-SUFFIX,pixiv.co.jp
+  - DOMAIN-SUFFIX,pixiv.help
+  - DOMAIN-SUFFIX,pixiv.me
+  - DOMAIN-SUFFIX,pixiv.net
+  - DOMAIN-SUFFIX,pixiv.org
+  - DOMAIN-SUFFIX,pixivision.net
+  - DOMAIN-SUFFIX,pximg.net

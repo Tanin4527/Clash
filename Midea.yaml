@@ -1,0 +1,17 @@
+# Midea (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Midea.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hualingdq.com.cn
+  - DOMAIN-SUFFIX,irsnp.com
+  - DOMAIN-SUFFIX,littleswan.com
+  - DOMAIN-SUFFIX,mdcdn.cn
+  - DOMAIN-SUFFIX,meizgd.com
+  - DOMAIN-SUFFIX,midea.cn
+  - DOMAIN-SUFFIX,midea.com
+  - DOMAIN-SUFFIX,midea.com.cn
+  - DOMAIN-SUFFIX,mideaepayuat.com
+  - DOMAIN-SUFFIX,msmartlife.cn
+  - DOMAIN-SUFFIX,msmartlife.com
+  - DOMAIN-SUFFIX,smartmidea.net
+  - DOMAIN-SUFFIX,xiaomaigui.com

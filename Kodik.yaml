@@ -1,0 +1,9 @@
+# Kodik (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Kodik.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,kodik-storage.com
+  - DOMAIN-SUFFIX,kodik.biz
+  - DOMAIN-SUFFIX,kodik.cc
+  - DOMAIN-SUFFIX,kodik.info
+  - DOMAIN-SUFFIX,kodikplayer.com

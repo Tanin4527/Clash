@@ -1,0 +1,10 @@
+# Yunlaopo (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Yunlaopo.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,doure.net
+  - DOMAIN-SUFFIX,kuaipa.net
+  - DOMAIN-SUFFIX,miaopa.net
+  - DOMAIN-SUFFIX,yunlaopo.cc
+  - DOMAIN-SUFFIX,yunlaopo.com
+  - DOMAIN-SUFFIX,yunlaopo.net

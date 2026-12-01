@@ -1,0 +1,10 @@
+# myTVSUPER (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/myTVSUPER.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,mytvsuper.com
+  - DOMAIN-SUFFIX,tvb.com
+  - DOMAIN,mytvsuperlimited.hb.omtrdc.net
+  - DOMAIN,mytvsuperlimited.sc.omtrdc.net
+  - DOMAIN-KEYWORD,nowtv100
+  - DOMAIN-KEYWORD,rthklive

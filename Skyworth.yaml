@@ -1,0 +1,11 @@
+# Skyworth (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: v2fly; same entries as Loon/Skyworth.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,coocaa.com
+  - DOMAIN-SUFFIX,coocaatv.com
+  - DOMAIN-SUFFIX,skyworth.com
+  - DOMAIN-SUFFIX,skyworthbox.com
+  - DOMAIN-SUFFIX,skyworthdigital.com
+  - DOMAIN-SUFFIX,skyworthiot.com
+  - DOMAIN-SUFFIX,xiaopaitech.com

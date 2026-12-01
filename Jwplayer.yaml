@@ -1,0 +1,10 @@
+# Jwplayer (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Jwplayer.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,jwpcdn.com
+  - DOMAIN-SUFFIX,jwplatform.com
+  - DOMAIN-SUFFIX,jwplayer.com
+  - DOMAIN-SUFFIX,jwpltx.com
+  - DOMAIN-SUFFIX,jwpsrv.com
+  - DOMAIN-SUFFIX,longtailvideo.com

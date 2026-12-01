@@ -1,0 +1,15 @@
+# XueQiu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/XueQiu.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,aiganggu.com
+  - DOMAIN-SUFFIX,danjuanapp.com
+  - DOMAIN-SUFFIX,danjuanfunds.com
+  - DOMAIN-SUFFIX,iganggu.com
+  - DOMAIN-SUFFIX,imedao.com
+  - DOMAIN-SUFFIX,imeigu.cn
+  - DOMAIN-SUFFIX,imeigu.com.cn
+  - DOMAIN-SUFFIX,ncfjj.com
+  - DOMAIN-SUFFIX,snowballfinance.com
+  - DOMAIN-SUFFIX,snowballsecurities.com
+  - DOMAIN-SUFFIX,xueqiu.com

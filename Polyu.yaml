@@ -1,0 +1,9 @@
+# Polyu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Polyu.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cpce-polyu.edu.hk
+  - DOMAIN-SUFFIX,hkcc-polyu.edu.hk
+  - DOMAIN-SUFFIX,polyu.edu.hk
+  - DOMAIN-SUFFIX,polyu.hk
+  - DOMAIN-SUFFIX,speed-polyu.edu.hk

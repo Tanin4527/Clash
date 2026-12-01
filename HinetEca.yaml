@@ -1,0 +1,9 @@
+# HinetEca (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/HinetEca.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,eca.hinet.net
+  - DOMAIN-SUFFIX,gtlsca.nat.gov.tw
+  - DOMAIN-SUFFIX,pki.hinet.net
+  - DOMAIN-SUFFIX,publicca.hinet.net
+  - DOMAIN-SUFFIX,tls.hinet.net

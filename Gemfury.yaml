@@ -1,0 +1,10 @@
+# Gemfury (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Gemfury.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fury.blog
+  - DOMAIN-SUFFIX,fury.co
+  - DOMAIN-SUFFIX,fury.dev
+  - DOMAIN-SUFFIX,fury.help
+  - DOMAIN-SUFFIX,fury.io
+  - DOMAIN-SUFFIX,gemfury.com

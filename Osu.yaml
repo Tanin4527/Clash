@@ -1,0 +1,13 @@
+# Osu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Osu.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN,a.ppy.sh
+  - DOMAIN,assets.ppy.sh
+  - DOMAIN,c.ppy.sh
+  - DOMAIN,lazer.ppy.sh
+  - DOMAIN,m1.ppy.sh
+  - DOMAIN,notify.ppy.sh
+  - DOMAIN,osu.ppy.sh
+  - DOMAIN,sentry.ppy.sh
+  - DOMAIN,spectator.ppy.sh

@@ -1,0 +1,9 @@
+# Xiaoyuzhou (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Xiaoyuzhou.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,podcast.xyz
+  - DOMAIN-SUFFIX,xiaoyuzhoufm.com
+  - DOMAIN-SUFFIX,xyzcdn.net
+  - DOMAIN-SUFFIX,xyzfm.link
+  - DOMAIN-SUFFIX,xyzfm.space

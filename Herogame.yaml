@@ -1,0 +1,9 @@
+# Herogame (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Herogame.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hero.com
+  - DOMAIN-SUFFIX,heroesports.com
+  - DOMAIN-SUFFIX,herogame.com
+  - DOMAIN-SUFFIX,shyxhy.com
+  - DOMAIN-SUFFIX,yingxiong.com

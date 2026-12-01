@@ -1,0 +1,10 @@
+# Upai (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Upai.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,aicdn.com
+  - DOMAIN-SUFFIX,oncdp.com
+  - DOMAIN-SUFFIX,upai.com
+  - DOMAIN-SUFFIX,upaiyun.com
+  - DOMAIN-SUFFIX,upcdn.net
+  - DOMAIN-SUFFIX,upyun.com

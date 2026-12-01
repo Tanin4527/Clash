@@ -1,0 +1,9 @@
+# Godaddy (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Godaddy.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,godaddy
+  - DOMAIN-SUFFIX,godaddy.com
+  - DOMAIN-SUFFIX,godaddy.net
+  - DOMAIN-SUFFIX,wsimg.com
+  - DOMAIN-SUFFIX,x.co

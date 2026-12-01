@@ -1,0 +1,10 @@
+# Sonemic (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Sonemic.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,glitchwave.com
+  - DOMAIN-SUFFIX,rateyourmusic.com
+  - DOMAIN-SUFFIX,rym.fm
+  - DOMAIN-SUFFIX,snmc.io
+  - DOMAIN-SUFFIX,sonematic.net
+  - DOMAIN-SUFFIX,sonemic.com

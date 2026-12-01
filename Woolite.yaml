@@ -1,0 +1,11 @@
+# Woolite (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Woolite.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,woolite.ca
+  - DOMAIN-SUFFIX,woolite.cn
+  - DOMAIN-SUFFIX,woolite.com
+  - DOMAIN-SUFFIX,woolite.com.cn
+  - DOMAIN-SUFFIX,woolite.pl
+  - DOMAIN-SUFFIX,woolite.us
+  - DOMAIN-SUFFIX,woolitecarpet.com

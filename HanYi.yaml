@@ -1,0 +1,14 @@
+# HanYi (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/HanYi.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,fontstar.com.cn
+  - DOMAIN-SUFFIX,fontstudio.cn
+  - DOMAIN-SUFFIX,hanyi.com
+  - DOMAIN-SUFFIX,hanyi.com.cn
+  - DOMAIN-SUFFIX,hellofont.cn
+  - DOMAIN-SUFFIX,hellowebfont.com
+  - DOMAIN-SUFFIX,ifont.cn
+  - DOMAIN-SUFFIX,joytype.com
+  - DOMAIN,hellofontpreview.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,hellowebfonts.oss-cn-beijing.aliyuncs.com

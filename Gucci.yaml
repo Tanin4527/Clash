@@ -1,0 +1,11 @@
+# Gucci (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Gucci.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chimeforchange.org
+  - DOMAIN-SUFFIX,gucci
+  - DOMAIN-SUFFIX,gucci.cn
+  - DOMAIN-SUFFIX,gucci.com
+  - DOMAIN-SUFFIX,guccimuseo.com
+  - DOMAIN-SUFFIX,guccitimeless.com
+  - DOMAIN-SUFFIX,regiongold.com

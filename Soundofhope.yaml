@@ -1,0 +1,12 @@
+# Soundofhope (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Soundofhope.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,bayvoice.net
+  - DOMAIN-SUFFIX,ozvoice.org
+  - DOMAIN-SUFFIX,sohcradio.com
+  - DOMAIN-SUFFIX,sohfrance.org
+  - DOMAIN-SUFFIX,soundofhope.eu
+  - DOMAIN-SUFFIX,soundofhope.kr
+  - DOMAIN-SUFFIX,soundofhope.org
+  - DOMAIN-SUFFIX,wanokokorosoh.com

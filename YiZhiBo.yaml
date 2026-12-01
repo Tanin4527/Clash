@@ -1,0 +1,9 @@
+# YiZhiBo (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/YiZhiBo.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hifengli.com
+  - DOMAIN-SUFFIX,liexiulive.com
+  - DOMAIN-SUFFIX,sndks.com
+  - DOMAIN-SUFFIX,yizhibo.com
+  - DOMAIN-SUFFIX,yzbo.tv

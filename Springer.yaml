@@ -1,0 +1,9 @@
+# Springer (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Springer.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,apress.com
+  - DOMAIN-SUFFIX,springer.com
+  - DOMAIN-SUFFIX,springerlink.com
+  - DOMAIN-SUFFIX,springernature.com
+  - DOMAIN-SUFFIX,wkap.nl

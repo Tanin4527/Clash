@@ -1,0 +1,10 @@
+# Nikkei (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Nikkei.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,nikkei-cnbc.co.jp
+  - DOMAIN-SUFFIX,nikkei.co.jp
+  - DOMAIN-SUFFIX,nikkei.com
+  - DOMAIN-SUFFIX,nikkei.jp
+  - DOMAIN-SUFFIX,nikkei4946.com
+  - DOMAIN-SUFFIX,nikkeibp.co.jp

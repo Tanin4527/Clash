@@ -1,0 +1,9 @@
+# Keep (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Keep.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,calorietech.com
+  - DOMAIN-SUFFIX,gotokeep.com
+  - DOMAIN-SUFFIX,keep.com
+  - DOMAIN-SUFFIX,keep.com.cn
+  - DOMAIN-SUFFIX,keepcdn.com

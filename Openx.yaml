@@ -1,0 +1,9 @@
+# Openx (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Openx.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,openx.net
+  - DOMAIN-SUFFIX,openxadexchange.com
+  - DOMAIN-SUFFIX,openxcdn.net
+  - DOMAIN-SUFFIX,openxenterprise.com
+  - DOMAIN-SUFFIX,openxmarket.asia

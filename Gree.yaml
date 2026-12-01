@@ -1,0 +1,11 @@
+# Gree (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Gree.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gree.cn
+  - DOMAIN-SUFFIX,gree.com
+  - DOMAIN-SUFFIX,gree.com.cn
+  - DOMAIN-SUFFIX,greeyun.com
+  - DOMAIN-SUFFIX,kinghomechina.com
+  - DOMAIN-SUFFIX,tosot.com.cn
+  - DOMAIN-SUFFIX,zhlyen.com

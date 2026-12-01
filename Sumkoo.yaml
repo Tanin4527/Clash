@@ -1,0 +1,14 @@
+# Sumkoo (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Sumkoo.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gongqingyun.cn
+  - DOMAIN-SUFFIX,jzfz.net
+  - DOMAIN-SUFFIX,sumkoo.cn
+  - DOMAIN-SUFFIX,sumkoo.com
+  - DOMAIN-SUFFIX,sumkoo.net
+  - DOMAIN-SUFFIX,veeqi.net
+  - DOMAIN-SUFFIX,wenmingban.com
+  - DOMAIN-SUFFIX,zhiyuanhe.cn
+  - DOMAIN-SUFFIX,zhiyuanyun.com.cn
+  - DOMAIN-SUFFIX,zyhe.com.cn

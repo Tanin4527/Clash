@@ -1,0 +1,12 @@
+# Gog (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Gog.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gog-services.com
+  - DOMAIN-SUFFIX,gog-statics.com
+  - DOMAIN-SUFFIX,gog.com
+  - DOMAIN-SUFFIX,gog.qtlglb.com
+  - DOMAIN-SUFFIX,gogalaxy.com
+  - DOMAIN,gog-cdn-lumen.secure2.footprint.net
+  - DOMAIN,gog-cdn.akamaized.net
+  - DOMAIN,gog.salesmanago.com

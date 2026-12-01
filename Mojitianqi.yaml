@@ -1,0 +1,11 @@
+# Mojitianqi (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/Mojitianqi.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,airnut.com
+  - DOMAIN-SUFFIX,moji.com
+  - DOMAIN-SUFFIX,mojicb.com
+  - DOMAIN-SUFFIX,mojichina.com
+  - DOMAIN-SUFFIX,mojitest.com
+  - DOMAIN-SUFFIX,moweather.com
+  - DOMAIN-SUFFIX,xiaomo.cn

@@ -1,0 +1,12 @@
+# NivodTV (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/NivodTV.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,biggggg.com
+  - DOMAIN-SUFFIX,mudvod.tv
+  - DOMAIN-SUFFIX,nbys.tv
+  - DOMAIN-SUFFIX,nbys1.tv
+  - DOMAIN-SUFFIX,nbyy.tv
+  - DOMAIN-SUFFIX,newpppp.com
+  - DOMAIN-SUFFIX,vod360.net
+  - DOMAIN-KEYWORD,nivod

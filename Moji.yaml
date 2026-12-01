@@ -1,0 +1,10 @@
+# Moji (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Moji.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,airnut.com
+  - DOMAIN-SUFFIX,moji.com
+  - DOMAIN-SUFFIX,moji001.com
+  - DOMAIN-SUFFIX,moji002.com
+  - DOMAIN-SUFFIX,mojicdn.com
+  - DOMAIN-SUFFIX,mojichina.com

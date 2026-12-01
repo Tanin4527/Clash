@@ -1,0 +1,11 @@
+# Haier (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Haier.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,casarte.com
+  - DOMAIN-SUFFIX,ehaier.com
+  - DOMAIN-SUFFIX,haier.com
+  - DOMAIN-SUFFIX,haier.net
+  - DOMAIN-SUFFIX,haiercash.com
+  - DOMAIN-SUFFIX,haiersmarthomes.com
+  - DOMAIN-SUFFIX,leader.com.cn

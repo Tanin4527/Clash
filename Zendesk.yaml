@@ -1,0 +1,10 @@
+# Zendesk (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Zendesk.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,outbound.io
+  - DOMAIN-SUFFIX,zdassets.com
+  - DOMAIN-SUFFIX,zdusercontent.com
+  - DOMAIN-SUFFIX,zendesk.com
+  - DOMAIN-SUFFIX,zndsk.com
+  - DOMAIN-SUFFIX,zopim.com

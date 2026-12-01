@@ -1,0 +1,9 @@
+# Gannett (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Gannett.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gannett-cdn.com
+  - DOMAIN-SUFFIX,gannett.com
+  - DOMAIN-SUFFIX,gannettdigital.com
+  - DOMAIN-SUFFIX,usatoday.com
+  - DOMAIN-SUFFIX,usatodaynetworkservice.com

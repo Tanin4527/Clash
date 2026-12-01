@@ -1,0 +1,9 @@
+# SymantecPki (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/SymantecPki.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,pki.symantec.com
+  - DOMAIN-SUFFIX,symauth.com
+  - DOMAIN-SUFFIX,symcb.com
+  - DOMAIN-SUFFIX,symcd.com
+  - DOMAIN-SUFFIX,ws.symantec.com

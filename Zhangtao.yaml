@@ -1,0 +1,12 @@
+# Zhangtao (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Zhangtao.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,accuratead.cn
+  - DOMAIN-SUFFIX,dutils.com
+  - DOMAIN-SUFFIX,hiaiabc.com
+  - DOMAIN-SUFFIX,mob.com
+  - DOMAIN-SUFFIX,mobsdks.com
+  - DOMAIN-SUFFIX,sharesdk.cn
+  - DOMAIN-SUFFIX,tec73.com
+  - DOMAIN-SUFFIX,yksdks.com

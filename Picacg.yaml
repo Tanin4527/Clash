@@ -1,0 +1,15 @@
+# Picacg (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Picacg.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,bikaa.xyz
+  - DOMAIN-SUFFIX,bikac.xyz
+  - DOMAIN-SUFFIX,bikaios.xyz
+  - DOMAIN-SUFFIX,diwodiwo.xyz
+  - DOMAIN-SUFFIX,manhuabika.com
+  - DOMAIN-SUFFIX,picacgp.com
+  - DOMAIN-SUFFIX,picacgy.com
+  - DOMAIN-SUFFIX,picacn.xyz
+  - DOMAIN-SUFFIX,picacomic.com
+  - DOMAIN-SUFFIX,picacomic.xyz
+  - DOMAIN-SUFFIX,wikawika.xyz

@@ -1,0 +1,9 @@
+# Yuanbei (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Yuanbei.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,i2oo.cn
+  - DOMAIN-SUFFIX,laoban100.com
+  - DOMAIN-SUFFIX,shengyi.ai
+  - DOMAIN-SUFFIX,shengyizhuanjia.com
+  - DOMAIN-SUFFIX,yuanbei.biz

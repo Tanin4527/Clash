@@ -1,0 +1,10 @@
+# Progress (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Progress.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chef.io
+  - DOMAIN-SUFFIX,getfiddler.com
+  - DOMAIN-SUFFIX,kemptechnologies.com
+  - DOMAIN-SUFFIX,progress.com
+  - DOMAIN-SUFFIX,sharefile.com
+  - DOMAIN-SUFFIX,telerik.com

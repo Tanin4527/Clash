@@ -1,0 +1,10 @@
+# Picsee (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Picsee.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,pics.ee
+  - DOMAIN-SUFFIX,picsee.co
+  - DOMAIN-SUFFIX,picsee.pro
+  - DOMAIN-SUFFIX,pise.pw
+  - DOMAIN-SUFFIX,pros.ee
+  - DOMAIN-SUFFIX,pse.is

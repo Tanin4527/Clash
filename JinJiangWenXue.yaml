@@ -1,0 +1,11 @@
+# JinJiangWenXue (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/JinJiangWenXue.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,chaba123.com
+  - DOMAIN-SUFFIX,jjwxc.cn
+  - DOMAIN-SUFFIX,jjwxc.com
+  - DOMAIN-SUFFIX,jjwxc.net
+  - DOMAIN-SUFFIX,jjwxc.org
+  - DOMAIN-SUFFIX,jjycw.net
+  - DOMAIN-SUFFIX,robook.com

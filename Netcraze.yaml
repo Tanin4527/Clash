@@ -1,0 +1,9 @@
+# Netcraze (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Netcraze.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,crazedns.ru
+  - DOMAIN-SUFFIX,netcraze.club
+  - DOMAIN-SUFFIX,netcraze.link
+  - DOMAIN-SUFFIX,netcraze.pro
+  - DOMAIN-SUFFIX,netcraze.ru

@@ -1,0 +1,12 @@
+# Mucinex (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Mucinex.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,mucinex.ca
+  - DOMAIN-SUFFIX,mucinex.cn
+  - DOMAIN-SUFFIX,mucinex.co.nz
+  - DOMAIN-SUFFIX,mucinex.com
+  - DOMAIN-SUFFIX,mucinex.com.cn
+  - DOMAIN-SUFFIX,mucinex.net
+  - DOMAIN-SUFFIX,mucinex.tv
+  - DOMAIN-SUFFIX,mucinexprofessional.com

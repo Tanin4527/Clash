@@ -1,0 +1,9 @@
+# Lianjia (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Lianjia.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,beckyroom.com
+  - DOMAIN-SUFFIX,bkzhibo.com
+  - DOMAIN-SUFFIX,ke.com
+  - DOMAIN-SUFFIX,lianjia.com
+  - DOMAIN-SUFFIX,ljcdn.com

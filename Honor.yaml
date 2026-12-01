@@ -1,0 +1,12 @@
+# Honor (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Honor.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hihonor.cn
+  - DOMAIN-SUFFIX,hihonor.com
+  - DOMAIN-SUFFIX,hihonorcdn.com
+  - DOMAIN-SUFFIX,hihonorcloud.com
+  - DOMAIN-SUFFIX,honor.cn
+  - DOMAIN-SUFFIX,honor.com
+  - DOMAIN-SUFFIX,honor.com.cn
+  - DOMAIN-SUFFIX,honorfile.com

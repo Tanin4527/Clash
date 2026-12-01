@@ -1,0 +1,9 @@
+# Suishouji (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Suishouji.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,feidee.cn
+  - DOMAIN-SUFFIX,feidee.com
+  - DOMAIN-SUFFIX,feidee.net
+  - DOMAIN-SUFFIX,ssjlicai.com
+  - DOMAIN-SUFFIX,sui.com

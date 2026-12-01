@@ -1,0 +1,11 @@
+# Rockstar (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Rockstar.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
+  - DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
+  - DOMAIN-SUFFIX,rockstargames.com
+  - DOMAIN-SUFFIX,rockstarnorth.com
+  - DOMAIN-SUFFIX,rsg.ms
+  - DOMAIN-SUFFIX,rsg.sc
+  - DOMAIN-SUFFIX,videos-rockstargames-com.akamaized.net

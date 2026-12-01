@@ -1,0 +1,11 @@
+# Movefree (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Movefree.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,keepmovingwithmovefree.com
+  - DOMAIN-SUFFIX,move-free.net
+  - DOMAIN-SUFFIX,movefree.cn
+  - DOMAIN-SUFFIX,movefreeoffers.com
+  - DOMAIN-SUFFIX,movefreerewards.com
+  - DOMAIN-SUFFIX,movefrees.com
+  - DOMAIN-SUFFIX,schiffvitamins.com

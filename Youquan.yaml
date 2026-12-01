@@ -1,0 +1,14 @@
+# Youquan (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Youquan.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,aitcfw.com
+  - DOMAIN-SUFFIX,aizgtc.com
+  - DOMAIN-SUFFIX,hangzhouyq.cn
+  - DOMAIN-SUFFIX,hangzhouyq.com
+  - DOMAIN-SUFFIX,zgxytc.com
+  - DOMAIN-SUFFIX,zgzsa.com
+  - DOMAIN-SUFFIX,zhonshian.cn
+  - DOMAIN-SUFFIX,zhonshian.com
+  - DOMAIN-SUFFIX,zhonshian.com.cn
+  - DOMAIN-SUFFIX,zjzsa.com

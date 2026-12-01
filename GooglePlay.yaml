@@ -1,0 +1,11 @@
+# GooglePlay (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/GooglePlay.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,googleplay.com
+  - DOMAIN-SUFFIX,play-fe.googleapis.com
+  - DOMAIN-SUFFIX,play-games.googleusercontent.com
+  - DOMAIN-SUFFIX,play-lh.googleusercontent.com
+  - DOMAIN-SUFFIX,play.google.com
+  - DOMAIN-SUFFIX,play.googleapis.com
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com

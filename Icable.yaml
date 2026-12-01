@@ -1,0 +1,10 @@
+# Icable (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Icable.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cabletv.com.hk
+  - DOMAIN-SUFFIX,fantv.hk
+  - DOMAIN-SUFFIX,hkopentv.com
+  - DOMAIN-SUFFIX,hoy.tv
+  - DOMAIN-SUFFIX,i-cable.com
+  - DOMAIN-SUFFIX,i-cablecomm.com

@@ -1,0 +1,10 @@
+# KuaiDi100 (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/KuaiDi100.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,baidiapp.com
+  - DOMAIN-SUFFIX,baidinet.com
+  - DOMAIN-SUFFIX,ckd.im
+  - DOMAIN-SUFFIX,kd100.com
+  - DOMAIN-SUFFIX,kuaidi100.com
+  - DOMAIN-SUFFIX,kuaidilab.com

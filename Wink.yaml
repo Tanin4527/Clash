@@ -1,0 +1,9 @@
+# Wink (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Wink.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,more.tv
+  - DOMAIN-SUFFIX,restream-media.net
+  - DOMAIN-SUFFIX,restream.ru
+  - DOMAIN-SUFFIX,wink.am
+  - DOMAIN-SUFFIX,wink.ru

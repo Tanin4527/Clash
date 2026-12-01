@@ -1,0 +1,9 @@
+# Sinopec (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Sinopec.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,sinopec-usa.com
+  - DOMAIN-SUFFIX,sinopec.com
+  - DOMAIN-SUFFIX,sinopecgroup.com
+  - DOMAIN-SUFFIX,sinopecnews.com.cn
+  - DOMAIN-SUFFIX,sinopecsales.com

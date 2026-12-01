@@ -1,0 +1,9 @@
+# Zhimeishe (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Zhimeishe.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,168sex.top
+  - DOMAIN-SUFFIX,a7sex.com
+  - DOMAIN-SUFFIX,ctotires.com
+  - DOMAIN-SUFFIX,ferryclean.com
+  - DOMAIN-SUFFIX,zhimeishe888.com

@@ -1,0 +1,12 @@
+# Idg (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Idg.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,idg.com
+  - DOMAIN-SUFFIX,idgcommunications.net
+  - DOMAIN-SUFFIX,idgconnect-direct.com
+  - DOMAIN-SUFFIX,idgconnect-resources.com
+  - DOMAIN-SUFFIX,idgconnect.com
+  - DOMAIN-SUFFIX,idgesg.net
+  - DOMAIN-SUFFIX,idginc.com
+  - DOMAIN-SUFFIX,idginsiderpro.com

@@ -1,0 +1,10 @@
+# Tutanota (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Tutanota.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,keemail.me
+  - DOMAIN-SUFFIX,tuta.com
+  - DOMAIN-SUFFIX,tuta.io
+  - DOMAIN-SUFFIX,tutamail.com
+  - DOMAIN-SUFFIX,tutanota.com
+  - DOMAIN-SUFFIX,tutanota.de

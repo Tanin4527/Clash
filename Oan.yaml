@@ -1,0 +1,9 @@
+# Oan (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Oan.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,aweencore.com
+  - DOMAIN-SUFFIX,awetv.com
+  - DOMAIN-SUFFIX,herringnetwork.com
+  - DOMAIN-SUFFIX,oanencore.com
+  - DOMAIN-SUFFIX,oann.com

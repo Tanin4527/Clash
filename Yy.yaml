@@ -1,0 +1,9 @@
+# Yy (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Yy.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,duowan.com
+  - DOMAIN-SUFFIX,dwstatic.com
+  - DOMAIN-SUFFIX,yy.com
+  - DOMAIN-SUFFIX,yyeshop.cn
+  - DOMAIN-SUFFIX,yystatic.com

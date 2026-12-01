@@ -1,0 +1,12 @@
+# Technogym (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Technogym.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,letsmoveforabetterworld.com
+  - DOMAIN-SUFFIX,technogym.bg
+  - DOMAIN-SUFFIX,technogym.ch
+  - DOMAIN-SUFFIX,technogym.com
+  - DOMAIN-SUFFIX,technogym.com.br
+  - DOMAIN-SUFFIX,technogym.ru
+  - DOMAIN-SUFFIX,technogym.su
+  - DOMAIN-SUFFIX,wellnessinstitute.com

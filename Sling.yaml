@@ -1,0 +1,9 @@
+# Sling (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Sling.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,dishworld.com
+  - DOMAIN-SUFFIX,movenetworks.com
+  - DOMAIN-SUFFIX,movetv.com
+  - DOMAIN-SUFFIX,sling.com
+  - DOMAIN-SUFFIX,slinginternational.com

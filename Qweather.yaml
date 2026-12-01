@@ -1,0 +1,9 @@
+# Qweather (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Qweather.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hecdn.net
+  - DOMAIN-SUFFIX,heweather.net
+  - DOMAIN-SUFFIX,qweather.com
+  - DOMAIN-SUFFIX,qweather.net
+  - DOMAIN-SUFFIX,qweatherapi.com

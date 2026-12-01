@@ -1,0 +1,9 @@
+# Remnawave (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Remnawave.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,docs.rw
+  - DOMAIN-SUFFIX,log.rw
+  - DOMAIN-SUFFIX,remna.dev
+  - DOMAIN-SUFFIX,remna.st
+  - DOMAIN-SUFFIX,try.rw

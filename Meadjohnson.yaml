@@ -1,0 +1,10 @@
+# Meadjohnson (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Meadjohnson.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,enfinitas.com.cn
+  - DOMAIN-SUFFIX,meadjohnson.com
+  - DOMAIN-SUFFIX,meadjohnson.com.cn
+  - DOMAIN-SUFFIX,meadjohnson.com.hk
+  - DOMAIN-SUFFIX,meadjohnson.com.tw
+  - DOMAIN-SUFFIX,meadjohnson.net

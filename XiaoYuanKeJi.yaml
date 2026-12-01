@@ -1,0 +1,9 @@
+# XiaoYuanKeJi (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/XiaoYuanKeJi.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,10010mx.com
+  - DOMAIN-SUFFIX,5gimos.com
+  - DOMAIN-SUFFIX,bizport.cn
+  - DOMAIN-SUFFIX,mfexcel.com
+  - DOMAIN-SUFFIX,microfountain.com

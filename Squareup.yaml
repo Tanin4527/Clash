@@ -1,0 +1,16 @@
+# Squareup (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Squareup.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cash.app
+  - DOMAIN-SUFFIX,cashbycashapp.com
+  - DOMAIN-SUFFIX,gosq.co
+  - DOMAIN-SUFFIX,gosq.com
+  - DOMAIN-SUFFIX,issquaredown.com
+  - DOMAIN-SUFFIX,issquareup.com
+  - DOMAIN-SUFFIX,mkt.com
+  - DOMAIN-SUFFIX,sellercommunity.com
+  - DOMAIN-SUFFIX,squarecapital.com
+  - DOMAIN-SUFFIX,squarecdn.com
+  - DOMAIN-SUFFIX,squarecloudservices.com
+  - DOMAIN-SUFFIX,squareup.com

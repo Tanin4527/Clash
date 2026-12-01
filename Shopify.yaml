@@ -1,0 +1,12 @@
+# Shopify (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Shopify.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,myshopify.com
+  - DOMAIN-SUFFIX,shop.app
+  - DOMAIN-SUFFIX,shopify.com
+  - DOMAIN-SUFFIX,shopify.dev
+  - DOMAIN-SUFFIX,shopifycdn.com
+  - DOMAIN-SUFFIX,shopifycloud.com
+  - DOMAIN-SUFFIX,shopifystatus.com
+  - DOMAIN-SUFFIX,shopifysvc.com

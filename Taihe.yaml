@@ -1,0 +1,10 @@
+# Taihe (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Taihe.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,91q.com
+  - DOMAIN-SUFFIX,dmhmusic.com
+  - DOMAIN-SUFFIX,showstart.com
+  - DOMAIN-SUFFIX,taihe.com
+  - DOMAIN-SUFFIX,taihemusic.cn
+  - DOMAIN-SUFFIX,th-music.com

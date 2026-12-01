@@ -1,0 +1,9 @@
+# Metart (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Metart.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,metart.com
+  - DOMAIN-SUFFIX,metartnetwork.com
+  - DOMAIN-SUFFIX,metcams.com
+  - DOMAIN-SUFFIX,naiadsystems.com
+  - DOMAIN-SUFFIX,nsimg.net

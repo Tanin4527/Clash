@@ -1,0 +1,12 @@
+# Golang (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Golang.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,go-lang.com
+  - DOMAIN-SUFFIX,go-lang.net
+  - DOMAIN-SUFFIX,go-lang.org
+  - DOMAIN-SUFFIX,go.dev
+  - DOMAIN-SUFFIX,godoc.org
+  - DOMAIN-SUFFIX,golang.com
+  - DOMAIN-SUFFIX,golang.net
+  - DOMAIN-SUFFIX,golang.org

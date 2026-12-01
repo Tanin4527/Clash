@@ -1,0 +1,10 @@
+# MicrosoftPki (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/MicrosoftPki.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,msocsp.com
+  - DOMAIN,crl.microsoft.com
+  - DOMAIN,mscrl.microsoft.com
+  - DOMAIN,ocsp.microsoft.com
+  - DOMAIN,oneocsp.microsoft.com
+  - DOMAIN,www.microsoft.com

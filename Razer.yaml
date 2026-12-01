@@ -1,0 +1,13 @@
+# Razer (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Razer.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,razer.com
+  - DOMAIN-SUFFIX,razerapi.com
+  - DOMAIN-SUFFIX,razerofficial.com
+  - DOMAIN-SUFFIX,razersupport.com
+  - DOMAIN-SUFFIX,razersynapse.com
+  - DOMAIN-SUFFIX,razerzone.com
+  - DOMAIN-SUFFIX,razerzone.jp
+  - DOMAIN-SUFFIX,respawnbyrazer.com
+  - DOMAIN-SUFFIX,rzr.to

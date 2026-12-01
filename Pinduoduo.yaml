@@ -1,0 +1,11 @@
+# Pinduoduo (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Pinduoduo.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,pddcdn.com
+  - DOMAIN-SUFFIX,pddim.com
+  - DOMAIN-SUFFIX,pddpic.com
+  - DOMAIN-SUFFIX,pddugc.com
+  - DOMAIN-SUFFIX,pinduoduo.com
+  - DOMAIN-SUFFIX,pinduoduo.net
+  - DOMAIN-SUFFIX,yangkeduo.com

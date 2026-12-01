@@ -1,0 +1,17 @@
+# MeiTu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/MeiTu.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,designkit.cn
+  - DOMAIN-SUFFIX,kaipai.com
+  - DOMAIN-SUFFIX,meipai.com
+  - DOMAIN-SUFFIX,meitu.com
+  - DOMAIN-SUFFIX,meitudata.com
+  - DOMAIN-SUFFIX,meitustat.com
+  - DOMAIN-SUFFIX,meituxiuxiu.com
+  - DOMAIN-SUFFIX,meiyan.com
+  - DOMAIN-SUFFIX,miraclevision.com
+  - DOMAIN-SUFFIX,roboneo.com
+  - DOMAIN-SUFFIX,whee.com
+  - DOMAIN-SUFFIX,wink.cn
+  - DOMAIN-SUFFIX,zcool.com.cn

@@ -1,0 +1,15 @@
+# Ku6 (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Ku6.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,feedsp.com
+  - DOMAIN-SUFFIX,juchang.cn
+  - DOMAIN-SUFFIX,juchang.com.cn
+  - DOMAIN-SUFFIX,ku6.cn
+  - DOMAIN-SUFFIX,ku6.com
+  - DOMAIN-SUFFIX,ku6.com.cn
+  - DOMAIN-SUFFIX,ku6.net
+  - DOMAIN-SUFFIX,ku6cdn.com
+  - DOMAIN-SUFFIX,ku6img.com
+  - DOMAIN-SUFFIX,ku6vms.com
+  - DOMAIN-SUFFIX,weiguan.com

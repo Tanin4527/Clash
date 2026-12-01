@@ -1,0 +1,10 @@
+# Wbgames (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Wbgames.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,warnerbrosgames.com
+  - DOMAIN-SUFFIX,wbagora.com
+  - DOMAIN-SUFFIX,wbgames.com
+  - DOMAIN-SUFFIX,wbinsights.com
+  - DOMAIN,datarouter.apps.netherrealm.com
+  - DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com

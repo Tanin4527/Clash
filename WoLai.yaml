@@ -1,0 +1,9 @@
+# WoLai (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/WoLai.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,wol.tv
+  - DOMAIN-SUFFIX,wolai.com
+  - DOMAIN-SUFFIX,wolai.ren
+  - DOMAIN-SUFFIX,wostatic.cn
+  - DOMAIN-SUFFIX,woyun.work

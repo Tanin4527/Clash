@@ -1,0 +1,9 @@
+# Mxroute (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Mxroute.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,mxlogin.com
+  - DOMAIN-SUFFIX,mxroute.com
+  - DOMAIN-SUFFIX,mxroutedocs.com
+  - DOMAIN-SUFFIX,mxroutehelp.com
+  - DOMAIN-SUFFIX,mxrouting.net

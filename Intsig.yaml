@@ -1,0 +1,9 @@
+# Intsig (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Intsig.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,camcard.com
+  - DOMAIN-SUFFIX,camscanner.com
+  - DOMAIN-SUFFIX,intsig.com
+  - DOMAIN-SUFFIX,intsig.net
+  - DOMAIN-SUFFIX,qixin.com

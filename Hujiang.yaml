@@ -1,0 +1,9 @@
+# Hujiang (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Hujiang.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cctalk.com
+  - DOMAIN-SUFFIX,hjapi.com
+  - DOMAIN-SUFFIX,hjfile.cn
+  - DOMAIN-SUFFIX,hujiang.com
+  - DOMAIN-SUFFIX,yeshj.com

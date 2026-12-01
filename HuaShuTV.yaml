@@ -1,0 +1,10 @@
+# HuaShuTV (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/HuaShuTV.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,hzcnc.com
+  - DOMAIN-SUFFIX,hzdtv.tv
+  - DOMAIN-SUFFIX,hzman.net
+  - DOMAIN-SUFFIX,wasu.cn
+  - DOMAIN-SUFFIX,wasu.tv
+  - DOMAIN-SUFFIX,wasumedia.cn

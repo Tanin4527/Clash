@@ -1,0 +1,13 @@
+# Yundaex (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Yundaex.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,udalogistic.cn
+  - DOMAIN-SUFFIX,udalogistic.com
+  - DOMAIN-SUFFIX,ydsys.cn
+  - DOMAIN-SUFFIX,yunda56.com
+  - DOMAIN-SUFFIX,yundaex.cn
+  - DOMAIN-SUFFIX,yundaex.com
+  - DOMAIN-SUFFIX,yundalog.com
+  - DOMAIN-SUFFIX,yundaltl.com
+  - DOMAIN-SUFFIX,yundasys.com

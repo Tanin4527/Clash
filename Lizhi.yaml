@@ -1,0 +1,10 @@
+# Lizhi (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Lizhi.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,gzlzfm.com
+  - DOMAIN-SUFFIX,lizhi.fm
+  - DOMAIN-SUFFIX,lizhifm.com
+  - DOMAIN-SUFFIX,lizhiinc.com
+  - DOMAIN-SUFFIX,lz310.com
+  - DOMAIN-SUFFIX,lzpipi.com

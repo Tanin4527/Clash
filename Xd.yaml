@@ -1,0 +1,16 @@
+# Xd (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Xd.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,ro.com
+  - DOMAIN-SUFFIX,tapapks.com
+  - DOMAIN-SUFFIX,tapimg.com
+  - DOMAIN-SUFFIX,tapimg.net
+  - DOMAIN-SUFFIX,taptap.cn
+  - DOMAIN-SUFFIX,taptap.com
+  - DOMAIN-SUFFIX,taptap.io
+  - DOMAIN-SUFFIX,taptapdada.com
+  - DOMAIN-SUFFIX,xd.cn
+  - DOMAIN-SUFFIX,xd.com
+  - DOMAIN-SUFFIX,xdcdn.net
+  - DOMAIN-SUFFIX,xindong.com

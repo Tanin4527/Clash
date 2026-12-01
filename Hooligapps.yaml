@@ -1,0 +1,12 @@
+# Hooligapps (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Hooligapps.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,cuntempire.com
+  - DOMAIN-SUFFIX,cuntwars.com
+  - DOMAIN-SUFFIX,dirtyleague.com
+  - DOMAIN-SUFFIX,faptitans.com
+  - DOMAIN-SUFFIX,hooligapps.com
+  - DOMAIN-SUFFIX,slotbitches.com
+  - DOMAIN-SUFFIX,smutstone.com
+  - DOMAIN-SUFFIX,townofsins.com

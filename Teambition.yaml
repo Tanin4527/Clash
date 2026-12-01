@@ -1,0 +1,14 @@
+# Teambition (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Teambition.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,jianliao.com
+  - DOMAIN-SUFFIX,project.ai
+  - DOMAIN-SUFFIX,talk.ai
+  - DOMAIN-SUFFIX,tbapp.com
+  - DOMAIN-SUFFIX,tburl.in
+  - DOMAIN-SUFFIX,teambition.com
+  - DOMAIN-SUFFIX,teambition.io
+  - DOMAIN-SUFFIX,teambition.net
+  - DOMAIN-SUFFIX,teambitionapis.com
+  - DOMAIN-SUFFIX,today.ai

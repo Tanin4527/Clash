@@ -1,0 +1,9 @@
+# Xnxx (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Xnxx.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,xnxx-cdn.com
+  - DOMAIN-SUFFIX,xnxx.com
+  - DOMAIN-SUFFIX,xnxx.net
+  - DOMAIN-SUFFIX,xnxx.tv
+  - DOMAIN-SUFFIX,xnxx3.com

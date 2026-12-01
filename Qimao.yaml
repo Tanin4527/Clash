@@ -1,0 +1,10 @@
+# Qimao (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: MetaCubeX + v2fly; same entries as Loon/Qimao.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,jiuyue919.com
+  - DOMAIN-SUFFIX,qimao.com
+  - DOMAIN-SUFFIX,qm989.com
+  - DOMAIN-SUFFIX,qmniu.com
+  - DOMAIN-SUFFIX,quehu.com
+  - DOMAIN-SUFFIX,wtzw.com

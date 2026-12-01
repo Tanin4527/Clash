@@ -1,0 +1,13 @@
+# Stripe (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7 + MetaCubeX + v2fly; same entries as Loon/Stripe.list.
+# Version: 2026-12-02
+payload:
+  - DOMAIN-SUFFIX,link.com
+  - DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripe.dev
+  - DOMAIN-SUFFIX,stripe.events
+  - DOMAIN-SUFFIX,stripe.global
+  - DOMAIN-SUFFIX,stripe.network
+  - DOMAIN-SUFFIX,stripecdn.com
+  - DOMAIN-KEYWORD,stripe
