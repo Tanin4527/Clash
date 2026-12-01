@@ -621,7 +621,7 @@
 | Line | blackmatrix7 + MetaCubeX + v2fly | 36 | https://tanin-rules.tanin4527.workers.dev/Clash/Line.yaml |
 | LineTV | blackmatrix7 | 8 | https://tanin-rules.tanin4527.workers.dev/Clash/LineTV.yaml |
 | LinkedIn | blackmatrix7 + MetaCubeX + v2fly | 12 | https://tanin-rules.tanin4527.workers.dev/Clash/LinkedIn.yaml |
-| LinuxDO | 自维护 + crt.sh | 54 | https://tanin-rules.tanin4527.workers.dev/Clash/LinuxDO.yaml |
+| LinuxDO | 自维护 + crt.sh | 53 | https://tanin-rules.tanin4527.workers.dev/Clash/LinuxDO.yaml |
 | LiTV | blackmatrix7 + MetaCubeX + v2fly | 12 | https://tanin-rules.tanin4527.workers.dev/Clash/LiTV.yaml |
 | Lizhi | MetaCubeX + v2fly | 6 | https://tanin-rules.tanin4527.workers.dev/Clash/Lizhi.yaml |
 | Logitech | blackmatrix7 + MetaCubeX + v2fly | 13 | https://tanin-rules.tanin4527.workers.dev/Clash/Logitech.yaml |
