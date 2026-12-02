@@ -367,7 +367,7 @@
 | Domob | blackmatrix7 | 26 | https://rule.tanin.cc/Clash/Domob.yaml |
 | Dongchedi | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Dongchedi.yaml |
 | Doubao | MetaCubeX + v2fly | 33 | https://rule.tanin.cc/Clash/Doubao.yaml |
-| DouYin | blackmatrix7 + MetaCubeX + v2fly | 78 | https://rule.tanin.cc/Clash/DouYin.yaml |
+| DouYin | blackmatrix7 + MetaCubeX + v2fly | 79 | https://rule.tanin.cc/Clash/DouYin.yaml |
 | Douyu | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Douyu.yaml |
 | Download | blackmatrix7 | 6 | https://rule.tanin.cc/Clash/Download.yaml |
 | Dropbox | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Clash/Dropbox.yaml |
