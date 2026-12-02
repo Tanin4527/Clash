@@ -61,7 +61,6 @@
 | Amazon | blackmatrix7 + MetaCubeX + v2fly | 258 | https://rule.tanin.cc/Clash/Amazon.yaml |
 | AmazonCN | blackmatrix7 | 47 | https://rule.tanin.cc/Clash/AmazonCN.yaml |
 | AmazonIP | blackmatrix7 | 1521 | https://rule.tanin.cc/Clash/AmazonIP.yaml |
-| AmazonPrimeVideo | blackmatrix7 | 25 | https://rule.tanin.cc/Clash/AmazonPrimeVideo.yaml |
 | Amc | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Amc.yaml |
 | AMD | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/AMD.yaml |
 | AMP | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/AMP.yaml |
@@ -763,7 +762,7 @@
 | Polyu | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Polyu.yaml |
 | Pornhub | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Clash/Pornhub.yaml |
 | PPTV | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Clash/PPTV.yaml |
-| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 31 | https://rule.tanin.cc/Clash/PrimeVideo.yaml |
+| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Clash/PrimeVideo.yaml |
 | Privacy | blackmatrix7 | 20 | https://rule.tanin.cc/Clash/Privacy.yaml |
 | Private | MetaCubeX + v2fly | 132 | https://rule.tanin.cc/Clash/Private.yaml |
 | PrivateTracker | blackmatrix7 | 248 | https://rule.tanin.cc/Clash/PrivateTracker.yaml |
