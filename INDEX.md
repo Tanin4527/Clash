@@ -444,6 +444,7 @@
 | Gettyimages | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Clash/Gettyimages.yaml |
 | Getui | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Getui.yaml |
 | Gfw | MetaCubeX | 4465 | https://rule.tanin.cc/Clash/Gfw.yaml |
+| GiffgaffWiFiCalling | 自维护 (O2 ePDG, 静态) | 6 | https://rule.tanin.cc/Clash/GiffgaffWiFiCalling.yaml |
 | Gigabyte | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Gigabyte.yaml |
 | Gismeteo | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Gismeteo.yaml |
 | GitHub | blackmatrix7 + MetaCubeX + v2fly | 65 | https://rule.tanin.cc/Clash/GitHub.yaml |

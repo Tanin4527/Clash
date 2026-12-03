@@ -1,0 +1,11 @@
+# Giffgaff WiFi Calling (VoWiFi) Split Routing (Clash / mihomo rule-provider, behavior: classical)
+# 与 Loon 仓 GiffgaffWiFiCalling.list 同源同条目。引用方指定策略 (英国节点,
+# 须真支持 UDP 转发并放行 UDP 500 / 4500)。UDP 端口兜底规则需在本地配置另加;
+# fake-ip 模式须把 '+.pub.3gppnetwork.org' 加入 fake-ip-filter。
+payload:
+  - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN-SUFFIX,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
+  - DOMAIN-SUFFIX,epdg.epc.geo.mnc010.mcc234.pub.3gppnetwork.org
+  - DOMAIN-SUFFIX,giffgaff.com
+  - DOMAIN-SUFFIX,giffgaff.design
+  - IP-CIDR,87.194.0.0/16
