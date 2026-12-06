@@ -1,6 +1,6 @@
 # Clash
 
-老沫自用的 Clash / mihomo 分流规则：1,061 份多源综合版（.yaml，classical rule-provider）＋ `Mirror/` 34 个常用服务规则集。作者：Tanin4527。
+老沫自用的 Clash / mihomo 分流规则：1,061 份多源综合版（.lsr，classical rule-provider）＋ `Mirror/` 34 个常用服务规则集。作者：Tanin4527。
 
 > 所有规则只含域名与 IP 段，不含任何节点、订阅或账号信息。仓库公开，raw 地址可直接订阅。
 
