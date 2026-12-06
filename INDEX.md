@@ -588,6 +588,7 @@
 | Kinopoisk | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Kinopoisk.yaml |
 | Kinopub | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Clash/Kinopub.yaml |
 | KKBOX | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Clash/KKBOX.yaml |
+| KKTV | blackmatrix7 + MetaCubeX + v2fly | 4 | https://rule.tanin.cc/Clash/KKTV.yaml |
 | Kodik | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Kodik.yaml |
 | Konami | MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Clash/Konami.yaml |
 | Kontur | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Kontur.yaml |
@@ -601,6 +602,7 @@
 | Kurogames | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Kurogames.yaml |
 | Kyodonews | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Clash/Kyodonews.yaml |
 | LAN | blackmatrix7 + MetaCubeX | 152 | https://rule.tanin.cc/Clash/LAN.yaml |
+| LAN_SPLITTER | 自维护 (内网保留段, 静态) | 9 | https://rule.tanin.cc/Clash/LAN_SPLITTER.yaml |
 | Landian | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Landian.yaml |
 | Lanzou | MetaCubeX + v2fly | 28 | https://rule.tanin.cc/Clash/Lanzou.yaml |
 | LanZouYun | blackmatrix7 | 36 | https://rule.tanin.cc/Clash/LanZouYun.yaml |
@@ -658,6 +660,7 @@
 | MicrosoftDev | MetaCubeX + v2fly | 78 | https://rule.tanin.cc/Clash/MicrosoftDev.yaml |
 | MicrosoftPki | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Clash/MicrosoftPki.yaml |
 | Midea | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Midea.yaml |
+| Migu | blackmatrix7 | 3 | https://rule.tanin.cc/Clash/Migu.yaml |
 | Mihoyo | MetaCubeX + v2fly | 23 | https://rule.tanin.cc/Clash/Mihoyo.yaml |
 | MihoyoCn | MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Clash/MihoyoCn.yaml |
 | Mindbox | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Clash/Mindbox.yaml |
@@ -795,6 +798,7 @@
 | Reddit | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Clash/Reddit.yaml |
 | Redotpay | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Redotpay.yaml |
 | Redtube | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Redtube.yaml |
+| REGION_SPLITTER | 自维护 (GEOIP,CN 收口, 静态) | 1 | https://rule.tanin.cc/Clash/REGION_SPLITTER.yaml |
 | Remnawave | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Remnawave.yaml |
 | Rferl | MetaCubeX + v2fly | 30 | https://rule.tanin.cc/Clash/Rferl.yaml |
 | Riot | blackmatrix7 + MetaCubeX + v2fly | 55 | https://rule.tanin.cc/Clash/Riot.yaml |
@@ -849,6 +853,7 @@
 | Sony | blackmatrix7 + MetaCubeX + v2fly | 128 | https://rule.tanin.cc/Clash/Sony.yaml |
 | Sonypictures | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Clash/Sonypictures.yaml |
 | SouFang | blackmatrix7 | 10 | https://rule.tanin.cc/Clash/SouFang.yaml |
+| SoundCloud | blackmatrix7 + MetaCubeX + v2fly | 4 | https://rule.tanin.cc/Clash/SoundCloud.yaml |
 | Soundofhope | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Soundofhope.yaml |
 | Spark | blackmatrix7 | 5 | https://rule.tanin.cc/Clash/Spark.yaml |
 | SpeedtestIntl | blackmatrix7 + MetaCubeX + v2fly | 24 | https://rule.tanin.cc/Clash/SpeedtestIntl.yaml |
@@ -905,6 +910,7 @@
 | ThomsonReuters | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Clash/ThomsonReuters.yaml |
 | TianWeiChengXin | blackmatrix7 | 23 | https://rule.tanin.cc/Clash/TianWeiChengXin.yaml |
 | TianYaForum | blackmatrix7 | 13 | https://rule.tanin.cc/Clash/TianYaForum.yaml |
+| TIDAL | blackmatrix7 + MetaCubeX + v2fly | 4 | https://rule.tanin.cc/Clash/TIDAL.yaml |
 | TigerFintech | blackmatrix7 | 19 | https://rule.tanin.cc/Clash/TigerFintech.yaml |
 | TikTok | blackmatrix7 + MetaCubeX + v2fly | 60 | https://rule.tanin.cc/Clash/TikTok.yaml |
 | Tilda | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Clash/Tilda.yaml |
@@ -1003,6 +1009,7 @@
 | Xbox | blackmatrix7 + MetaCubeX + v2fly | 49 | https://rule.tanin.cc/Clash/Xbox.yaml |
 | Xd | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Clash/Xd.yaml |
 | Xhamster | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Clash/Xhamster.yaml |
+| XiamiMusic | blackmatrix7 | 3 | https://rule.tanin.cc/Clash/XiamiMusic.yaml |
 | XianYu | blackmatrix7 | 16 | https://rule.tanin.cc/Clash/XianYu.yaml |
 | XiaoGouKeJi | blackmatrix7 | 17 | https://rule.tanin.cc/Clash/XiaoGouKeJi.yaml |
 | Xiaoheihe | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Xiaoheihe.yaml |
@@ -1032,6 +1039,7 @@
 | Youporn | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Youporn.yaml |
 | Youquan | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Clash/Youquan.yaml |
 | YouTube | blackmatrix7 + MetaCubeX + v2fly | 184 | https://rule.tanin.cc/Clash/YouTube.yaml |
+| YouTubeMusic | blackmatrix7 | 1 | https://rule.tanin.cc/Clash/YouTubeMusic.yaml |
 | YouZan | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/YouZan.yaml |
 | YtoExpress | MetaCubeX + v2fly | 43 | https://rule.tanin.cc/Clash/YtoExpress.yaml |
 | Yuanbei | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Yuanbei.yaml |

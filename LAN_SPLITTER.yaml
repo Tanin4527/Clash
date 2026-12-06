@@ -1,0 +1,12 @@
+# LAN Splitter (Clash / mihomo rule-provider, behavior: classical)
+# 与 Loon 仓 LAN_SPLITTER.list 同源同条目: 局域网与 IANA 保留段, 引用方指定策略 (通常 DIRECT)。
+payload:
+  - IP-CIDR,10.0.0.0/8
+  - IP-CIDR,100.64.0.0/10
+  - IP-CIDR,172.16.0.0/12
+  - IP-CIDR,192.0.0.0/24
+  - IP-CIDR,192.168.0.0/16
+  - IP-CIDR,198.18.0.0/15
+  - IP-CIDR6,::1/128
+  - IP-CIDR6,fc00::/7
+  - IP-CIDR6,fe80::/10
