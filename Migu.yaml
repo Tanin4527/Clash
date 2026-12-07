@@ -1,0 +1,7 @@
+# Migu (Clash / mihomo rule-provider, behavior: classical)
+# Merged from: blackmatrix7; same entries as Loon/Migu.list.
+# Version: 2026-12-07
+payload:
+  - DOMAIN-SUFFIX,cmvideo.cn
+  - DOMAIN-SUFFIX,migu.cn
+  - DOMAIN-SUFFIX,miguvideo.com
