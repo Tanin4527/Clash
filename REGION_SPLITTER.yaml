@@ -1,4 +1,0 @@
-# Region Splitter (CN) (Clash / mihomo rule-provider, behavior: classical)
-# 与 Loon 仓 REGION_SPLITTER.list 同源同条目: 全文仅一条 GEOIP,CN, 判断委托 mihomo 的 GeoIP 数据库。
-payload:
-  - GEOIP,CN
