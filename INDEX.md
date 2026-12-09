@@ -712,6 +712,7 @@
 | Nixos | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Nixos.lsr |
 | Nodeseek | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Nodeseek.lsr |
 | Noip | MetaCubeX + v2fly | 83 | https://rule.tanin.cc/Clash/Noip.lsr |
+| Northwest | 自维护 (Northwest 官网, 静态) | 1 | https://rule.tanin.cc/Clash/Northwest.lsr |
 | Notion | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Notion.lsr |
 | Now | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Clash/Now.lsr |
 | NTPService | blackmatrix7 | 82 | https://rule.tanin.cc/Clash/NTPService.lsr |
