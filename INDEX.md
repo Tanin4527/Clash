@@ -354,7 +354,7 @@
 | Dingdatech | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Dingdatech.lsr |
 | DingTalk | blackmatrix7 + MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Clash/DingTalk.lsr |
 | DingXiangYuan | blackmatrix7 | 16 | https://rule.tanin.cc/Clash/DingXiangYuan.lsr |
-| Direct | blackmatrix7 + MetaCubeX | 5663 | https://rule.tanin.cc/Clash/Direct.lsr |
+| Direct | blackmatrix7 + MetaCubeX | 5697 | https://rule.tanin.cc/Clash/Direct.lsr |
 | Discord | blackmatrix7 + MetaCubeX + v2fly | 29 | https://rule.tanin.cc/Clash/Discord.lsr |
 | DiscoveryPlus | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Clash/DiscoveryPlus.lsr |
 | Disney | blackmatrix7 + MetaCubeX + v2fly | 234 | https://rule.tanin.cc/Clash/Disney.lsr |

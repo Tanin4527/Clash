@@ -1,6 +1,6 @@
 # Direct (Clash / mihomo rule-provider, behavior: classical)
 # Merged from: blackmatrix7 + MetaCubeX; same entries as Loon/Direct.list.
-# Version: 2026-12-02
+# Version: 2026-12-10
 payload:
   - DOMAIN-SUFFIX,0033.cn
   - DOMAIN-SUFFIX,00cdn.com
@@ -62,9 +62,11 @@ payload:
   - DOMAIN-SUFFIX,123pan.com
   - DOMAIN-SUFFIX,123panpay.com
   - DOMAIN-SUFFIX,123u.com
+  - DOMAIN-SUFFIX,126.com
   - DOMAIN-SUFFIX,133.cn
   - DOMAIN-SUFFIX,13a.com
   - DOMAIN-SUFFIX,160.com
+  - DOMAIN-SUFFIX,163.com
   - DOMAIN-SUFFIX,1637.com
   - DOMAIN-SUFFIX,16888.com
   - DOMAIN-SUFFIX,16q.cn
@@ -141,6 +143,7 @@ payload:
   - DOMAIN-SUFFIX,360.com
   - DOMAIN-SUFFIX,360.net
   - DOMAIN-SUFFIX,360aiyi.com
+  - DOMAIN-SUFFIX,360buyimg.com
   - DOMAIN-SUFFIX,360chou.com
   - DOMAIN-SUFFIX,360daikuan.com
   - DOMAIN-SUFFIX,360doc.com
@@ -488,9 +491,12 @@ payload:
   - DOMAIN-SUFFIX,akspeedy.com
   - DOMAIN-SUFFIX,aldwx.com
   - DOMAIN-SUFFIX,ali213.net
+  - DOMAIN-SUFFIX,alicdn.com
   - DOMAIN-SUFFIX,alicloudccp.com
   - DOMAIN-SUFFIX,aligames.com
   - DOMAIN-SUFFIX,alipan.com
+  - DOMAIN-SUFFIX,alipay.com
+  - DOMAIN-SUFFIX,alipayobjects.com
   - DOMAIN-SUFFIX,alittle-tea.com
   - DOMAIN-SUFFIX,aliwx.com.cn
   - DOMAIN-SUFFIX,aliwx.net
@@ -505,6 +511,7 @@ payload:
   - DOMAIN-SUFFIX,alookweb.com
   - DOMAIN-SUFFIX,aloys233.top
   - DOMAIN-SUFFIX,alpharatio.cc
+  - DOMAIN-SUFFIX,amap.com
   - DOMAIN-SUFFIX,amazonaws.cn
   - DOMAIN-SUFFIX,amazonaws.com.cn
   - DOMAIN-SUFFIX,amazonwebservices.cn
@@ -593,6 +600,7 @@ payload:
   - DOMAIN-SUFFIX,autohome.tel
   - DOMAIN-SUFFIX,autoimg.cn
   - DOMAIN-SUFFIX,autoimg.com.cn
+  - DOMAIN-SUFFIX,autonavi.com
   - DOMAIN-SUFFIX,avermedia.cn
   - DOMAIN-SUFFIX,avgv.cc
   - DOMAIN-SUFFIX,avicfund.cn
@@ -759,12 +767,15 @@ payload:
   - DOMAIN-SUFFIX,bigmodel.cn
   - DOMAIN-SUFFIX,bihu.com
   - DOMAIN-SUFFIX,biji.com
+  - DOMAIN-SUFFIX,biliapi.com
+  - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,bilibiligame.cn
   - DOMAIN-SUFFIX,bilibiligame.co
   - DOMAIN-SUFFIX,bilibiligame.net
   - DOMAIN-SUFFIX,biligame.co
   - DOMAIN-SUFFIX,biligame.com
   - DOMAIN-SUFFIX,biligame.net
+  - DOMAIN-SUFFIX,bilivideo.com
   - DOMAIN-SUFFIX,bio-equip.com
   - DOMAIN-SUFFIX,bio360.net
   - DOMAIN-SUFFIX,bio4p.com
@@ -851,6 +862,7 @@ payload:
   - DOMAIN-SUFFIX,bxexpress.com.cn
   - DOMAIN-SUFFIX,byd.com
   - DOMAIN-SUFFIX,bystack.com
+  - DOMAIN-SUFFIX,bytedance.com
   - DOMAIN-SUFFIX,c-t.work
   - DOMAIN-SUFFIX,cabbagebox.com
   - DOMAIN-SUFFIX,cabdirect.org
@@ -1332,6 +1344,7 @@ payload:
   - DOMAIN-SUFFIX,ctoutiao.com
   - DOMAIN-SUFFIX,ctovcdn.com
   - DOMAIN-SUFFIX,ctrender.com
+  - DOMAIN-SUFFIX,ctrip.com
   - DOMAIN-SUFFIX,ctsbw.com
   - DOMAIN-SUFFIX,ctsec.com
   - DOMAIN-SUFFIX,ctvpost.com
@@ -1661,6 +1674,7 @@ payload:
   - DOMAIN-SUFFIX,easiu.com
   - DOMAIN-SUFFIX,eastday.com
   - DOMAIN-SUFFIX,eastgame.org
+  - DOMAIN-SUFFIX,eastmoney.com
   - DOMAIN-SUFFIX,eastsoo.com
   - DOMAIN-SUFFIX,easyliao.com
   - DOMAIN-SUFFIX,easytier.cn
@@ -2384,6 +2398,7 @@ payload:
   - DOMAIN-SUFFIX,huashangtop.com
   - DOMAIN-SUFFIX,huashengdaili.com
   - DOMAIN-SUFFIX,huatu.com
+  - DOMAIN-SUFFIX,huawei.com
   - DOMAIN-SUFFIX,huaweiapaas.com
   - DOMAIN-SUFFIX,huayingsc.com
   - DOMAIN-SUFFIX,huazhu.com
@@ -2464,6 +2479,7 @@ payload:
   - DOMAIN-SUFFIX,iboxpay.com
   - DOMAIN-SUFFIX,ibuychem.com
   - DOMAIN-SUFFIX,icaidao.com
+  - DOMAIN-SUFFIX,icbc.com.cn
   - DOMAIN-SUFFIX,icc.link
   - DOMAIN-SUFFIX,iceo.com.cn
   - DOMAIN-SUFFIX,icetorrent.org
@@ -2583,6 +2599,7 @@ payload:
   - DOMAIN-SUFFIX,ipshudi.com
   - DOMAIN-SUFFIX,ipssh.net
   - DOMAIN-SUFFIX,iqilu.com
+  - DOMAIN-SUFFIX,iqiyi.com
   - DOMAIN-SUFFIX,iranshao.com
   - DOMAIN-SUFFIX,ireader.com
   - DOMAIN-SUFFIX,iresearch.cn
@@ -2617,6 +2634,7 @@ payload:
   - DOMAIN-SUFFIX,ivwen.com
   - DOMAIN-SUFFIX,iwangding.com
   - DOMAIN-SUFFIX,ixiaochuan.cn
+  - DOMAIN-SUFFIX,ixigua.com
   - DOMAIN-SUFFIX,iyiou.com
   - DOMAIN-SUFFIX,iyunmu.com
   - DOMAIN-SUFFIX,iyunxiao.com
@@ -2637,6 +2655,7 @@ payload:
   - DOMAIN-SUFFIX,jbcz.tv
   - DOMAIN-SUFFIX,jchat.io
   - DOMAIN-SUFFIX,jcrb.com
+  - DOMAIN-SUFFIX,jd.com
   - DOMAIN-SUFFIX,jdair.net
   - DOMAIN-SUFFIX,jduoduo.com
   - DOMAIN-SUFFIX,jdzj.com
@@ -3363,6 +3382,7 @@ payload:
   - DOMAIN-SUFFIX,mgtv.com
   - DOMAIN-SUFFIX,mhystatic.com
   - DOMAIN-SUFFIX,mhyurl.cn
+  - DOMAIN-SUFFIX,mi.com
   - DOMAIN-SUFFIX,miaibox.com
   - DOMAIN-SUFFIX,miaobolive.com
   - DOMAIN-SUFFIX,miaoda.cn
@@ -3549,6 +3569,7 @@ payload:
   - DOMAIN-SUFFIX,nesc.cn
   - DOMAIN-SUFFIX,netbian.com
   - DOMAIN-SUFFIX,netbig.top
+  - DOMAIN-SUFFIX,netease.com
   - DOMAIN-SUFFIX,netzz.net
   - DOMAIN-SUFFIX,newaircloud.com
   - DOMAIN-SUFFIX,newasp.net
@@ -3669,6 +3690,7 @@ payload:
   - DOMAIN-SUFFIX,openmidas.com
   - DOMAIN-SUFFIX,openvela.com
   - DOMAIN-SUFFIX,oppaiti.me
+  - DOMAIN-SUFFIX,oppo.com
   - DOMAIN-SUFFIX,oray.com
   - DOMAIN-SUFFIX,oray.net
   - DOMAIN-SUFFIX,orayer.com
@@ -3893,6 +3915,7 @@ payload:
   - DOMAIN-SUFFIX,qiuwen.wiki
   - DOMAIN-SUFFIX,qiuwenbaike.cn
   - DOMAIN-SUFFIX,qixin.com
+  - DOMAIN-SUFFIX,qiyi.com
   - DOMAIN-SUFFIX,qiyou.cn
   - DOMAIN-SUFFIX,qizuang.com
   - DOMAIN-SUFFIX,qjmotorlink.com
@@ -3907,6 +3930,7 @@ payload:
   - DOMAIN-SUFFIX,qnsdk.com
   - DOMAIN-SUFFIX,qnssl.com
   - DOMAIN-SUFFIX,qpmcn.com
+  - DOMAIN-SUFFIX,qq.com
   - DOMAIN-SUFFIX,qq.design
   - DOMAIN-SUFFIX,qq163.com
   - DOMAIN-SUFFIX,qq163.net
@@ -4182,6 +4206,7 @@ payload:
   - DOMAIN-SUFFIX,sifou.com
   - DOMAIN-SUFFIX,simei8.com
   - DOMAIN-SUFFIX,simuwang.com
+  - DOMAIN-SUFFIX,sina.com.cn
   - DOMAIN-SUFFIX,sinesafe.com
   - DOMAIN-SUFFIX,singworld.net
   - DOMAIN-SUFFIX,sinopec-usa.com
@@ -4390,6 +4415,7 @@ payload:
   - DOMAIN-SUFFIX,tantanapp.com
   - DOMAIN-SUFFIX,tanwan.com
   - DOMAIN-SUFFIX,tao123.com
+  - DOMAIN-SUFFIX,taobao.com
   - DOMAIN-SUFFIX,taoche.com
   - DOMAIN-SUFFIX,taodocs.com
   - DOMAIN-SUFFIX,taomee.com
@@ -4414,6 +4440,7 @@ payload:
   - DOMAIN-SUFFIX,telunsu.net
   - DOMAIN-SUFFIX,tencent-cloud.cn
   - DOMAIN-SUFFIX,tencent-cloud.com
+  - DOMAIN-SUFFIX,tencent.com
   - DOMAIN-SUFFIX,tencent.design
   - DOMAIN-SUFFIX,tencentcloud.com
   - DOMAIN-SUFFIX,tencentmusic.com
@@ -4500,6 +4527,7 @@ payload:
   - DOMAIN-SUFFIX,tkhealthcare.com
   - DOMAIN-SUFFIX,tlgslb.cn
   - DOMAIN-SUFFIX,tlgslb.com
+  - DOMAIN-SUFFIX,tmall.com
   - DOMAIN-SUFFIX,tmcdn.net
   - DOMAIN-SUFFIX,tmjiasuqi.com
   - DOMAIN-SUFFIX,tmtpost.com
@@ -4737,6 +4765,7 @@ payload:
   - DOMAIN-SUFFIX,vipstatic.com
   - DOMAIN-SUFFIX,vistopia.com.cn
   - DOMAIN-SUFFIX,viviv.com
+  - DOMAIN-SUFFIX,vivo.com
   - DOMAIN-SUFFIX,vobao.com
   - DOMAIN-SUFFIX,voc.com.cn
   - DOMAIN-SUFFIX,voicecloud.cn
@@ -4797,6 +4826,7 @@ payload:
   - DOMAIN-SUFFIX,webterren.com
   - DOMAIN-SUFFIX,wegamedeveloper.com
   - DOMAIN-SUFFIX,wegobank.cn
+  - DOMAIN-SUFFIX,weibo.com
   - DOMAIN-SUFFIX,weicaifu.com
   - DOMAIN-SUFFIX,weidian.com
   - DOMAIN-SUFFIX,weilaicaijing.com
@@ -4968,6 +4998,7 @@ payload:
   - DOMAIN-SUFFIX,xhby.net
   - DOMAIN-SUFFIX,xhlsgs.com
   - DOMAIN-SUFFIX,xhmedia.com
+  - DOMAIN-SUFFIX,xhscdn.com
   - DOMAIN-SUFFIX,xhsd.com
   - DOMAIN-SUFFIX,xhsdzd.com
   - DOMAIN-SUFFIX,xiachufang.com
@@ -4984,6 +5015,7 @@ payload:
   - DOMAIN-SUFFIX,xiaoe-tech.com
   - DOMAIN-SUFFIX,xiaogouh5.com
   - DOMAIN-SUFFIX,xiaoheihe.cn
+  - DOMAIN-SUFFIX,xiaohongshu.com
   - DOMAIN-SUFFIX,xiaohuanxiong.com
   - DOMAIN-SUFFIX,xiaoka.tv
   - DOMAIN-SUFFIX,xiaokaxiu.com
@@ -4994,6 +5026,7 @@ payload:
   - DOMAIN-SUFFIX,xiaomaicn.com
   - DOMAIN-SUFFIX,xiaomaigui.com
   - DOMAIN-SUFFIX,xiaomengai.com
+  - DOMAIN-SUFFIX,xiaomi.com
   - DOMAIN-SUFFIX,xiaomimimo.com
   - DOMAIN-SUFFIX,xiaomingtaiji.com
   - DOMAIN-SUFFIX,xiaopeng.com
@@ -5205,6 +5238,7 @@ payload:
   - DOMAIN-SUFFIX,youhua.com
   - DOMAIN-SUFFIX,youjiao.com
   - DOMAIN-SUFFIX,youke.co
+  - DOMAIN-SUFFIX,youku.com
   - DOMAIN-SUFFIX,youlai.cn
   - DOMAIN-SUFFIX,youliancloud.cn
   - DOMAIN-SUFFIX,youshang.com
