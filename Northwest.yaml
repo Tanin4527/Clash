@@ -2,3 +2,4 @@
 # 与 Loon 仓 Northwest.list 同源同条目。引用方指定策略 (美国节点)。
 payload:
   - DOMAIN-SUFFIX,northwestregisteredagent.com
+  - DOMAIN-SUFFIX,corporatetools.com
