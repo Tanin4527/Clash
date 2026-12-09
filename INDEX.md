@@ -602,7 +602,6 @@
 | Kurogames | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Kurogames.lsr |
 | Kyodonews | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Clash/Kyodonews.lsr |
 | LAN | blackmatrix7 + MetaCubeX | 152 | https://rule.tanin.cc/Clash/LAN.lsr |
-| LAN_SPLITTER | 自维护 (内网保留段, 静态) | 9 | https://rule.tanin.cc/Clash/LAN_SPLITTER.lsr |
 | Landian | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Landian.lsr |
 | Lanzou | MetaCubeX + v2fly | 28 | https://rule.tanin.cc/Clash/Lanzou.lsr |
 | LanZouYun | blackmatrix7 | 36 | https://rule.tanin.cc/Clash/LanZouYun.lsr |
@@ -799,7 +798,6 @@
 | Reddit | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Clash/Reddit.lsr |
 | Redotpay | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Redotpay.lsr |
 | Redtube | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Redtube.lsr |
-| REGION_SPLITTER | 自维护 (GEOIP,CN 收口, 静态) | 1 | https://rule.tanin.cc/Clash/REGION_SPLITTER.lsr |
 | Remnawave | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Remnawave.lsr |
 | Rferl | MetaCubeX + v2fly | 30 | https://rule.tanin.cc/Clash/Rferl.lsr |
 | Riot | blackmatrix7 + MetaCubeX + v2fly | 55 | https://rule.tanin.cc/Clash/Riot.lsr |
