@@ -652,7 +652,7 @@
 | MeiTu | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/MeiTu.lsr |
 | MeiTuan | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Clash/MeiTuan.lsr |
 | MeiZu | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Clash/MeiZu.lsr |
-| Meta | 自维护 + RIPEstat + aapls + blackmatrix7 | 715 | https://rule.tanin.cc/Clash/Meta.lsr |
+| Meta | 自维护 + RIPEstat + aapls + blackmatrix7 | 717 | https://rule.tanin.cc/Clash/Meta.lsr |
 | Metabrainz | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Metabrainz.lsr |
 | Metart | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Clash/Metart.lsr |
 | Microsoft | blackmatrix7 + MetaCubeX + v2fly | 767 | https://rule.tanin.cc/Clash/Microsoft.lsr |
@@ -711,7 +711,7 @@
 | Nixos | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Clash/Nixos.lsr |
 | Nodeseek | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Clash/Nodeseek.lsr |
 | Noip | MetaCubeX + v2fly | 83 | https://rule.tanin.cc/Clash/Noip.lsr |
-| Northwest | 自维护 (Northwest 官网, 静态) | 1 | https://rule.tanin.cc/Clash/Northwest.lsr |
+| Northwest | 自维护 (Northwest 官网, 静态) | 2 | https://rule.tanin.cc/Clash/Northwest.lsr |
 | Notion | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Clash/Notion.lsr |
 | Now | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Clash/Now.lsr |
 | NTPService | blackmatrix7 | 82 | https://rule.tanin.cc/Clash/NTPService.lsr |
