@@ -1,4 +1,4 @@
-# Opusetta (Clash / mihomo rule-provider, behavior: classical)
+# Opusetta 出口体检 (Clash / mihomo rule-provider, behavior: classical)
 # 与 Loon 仓 Opusetta.list 同源同条目。手工维护静态集, 引用方指定 Opusetta 策略组。
 payload:
   - DOMAIN-SUFFIX,ipwho.is
@@ -7,21 +7,3 @@ payload:
   - DOMAIN-SUFFIX,net.coffee
   - DOMAIN,www.cloudflare.com
   - IP-CIDR,1.1.1.1/32
-  - DOMAIN-SUFFIX,anthropic.ai
-  - DOMAIN-SUFFIX,anthropic.dev
-  - DOMAIN-SUFFIX,claude.design
-  - DOMAIN-SUFFIX,claudestudio.ai
-  - DOMAIN-SUFFIX,claude.fedstart.com
-  - DOMAIN-SUFFIX,claude.findahelpline.com
-  - DOMAIN-SUFFIX,gmailmcp.googleapis.com
-  - DOMAIN-SUFFIX,drivemcp.googleapis.com
-  - DOMAIN-SUFFIX,calendarmcp.googleapis.com
-  - DOMAIN-SUFFIX,datadoghq.com
-  - DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-  - DOMAIN-SUFFIX,r.stripe.com
-  - DOMAIN-SUFFIX,siftscience.com
-  - DOMAIN-SUFFIX,api.segment.io
-  - DOMAIN-SUFFIX,fcmtoken.googleapis.com
-  - DOMAIN-SUFFIX,firebaselogging.googleapis.com
-  - DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
-  - DOMAIN-SUFFIX,app-measurement.com
